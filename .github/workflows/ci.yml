@@ -1,0 +1,102 @@
+name: CI
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  build-and-test:
+    if: github.event.repository.visibility == 'public'
+    name: ${{ matrix.target.name }} ${{ matrix.target.backend }} ${{ matrix.build_type }} ${{ matrix.validation }}
+    runs-on: ${{ matrix.target.os }}
+    timeout-minutes: 60
+
+    strategy:
+      fail-fast: false
+
+      # Each target pins one backend. The job fails if that backend cannot start.
+      matrix:
+        build_type: [Debug, Release]
+        validation: [eOff, eReleaseLight, eDeveloper, eCapture]
+        target:
+          - { name: linux-gcc14, os: ubuntu-24.04, cc: gcc-14, cxx: g++-14, backend: vulkan, vulkan_driver: "true" }
+          - { name: linux-gcc14, os: ubuntu-24.04, cc: gcc-14, cxx: g++-14, backend: "null" }
+          - { name: linux-clang18, os: ubuntu-24.04, cc: clang-18, cxx: clang++-18, backend: vulkan, vulkan_driver: "true" }
+          - { name: linux-clang18, os: ubuntu-24.04, cc: clang-18, cxx: clang++-18, backend: "null" }
+          - { name: macos-appleclang, os: macos-latest, backend: metal }
+          - { name: macos-appleclang, os: macos-latest, backend: metal4 }
+          - { name: macos-appleclang, os: macos-latest, backend: "null" }
+          - { name: windows-msvc, os: windows-2025, backend: d3d12 }
+          - { name: windows-msvc, os: windows-2025, backend: vulkan, vulkan_driver: "true" }
+          - { name: windows-msvc, os: windows-2025, backend: "null" }
+
+    env:
+      BUILD_TYPE: ${{ matrix.build_type }}
+      CMAKE_BUILD_PARALLEL_LEVEL: 4
+      CTEST_PARALLEL_LEVEL: 4
+
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: ./.github/actions/setup-build
+        with:
+          cc: ${{ matrix.target.cc }}
+          cxx: ${{ matrix.target.cxx }}
+          vulkan-driver: ${{ matrix.target.vulkan_driver }}
+          # The validation mode is a compile definition on every suite.
+          cache-key: ci-${{ matrix.target.name }}-${{ matrix.build_type }}-${{ matrix.validation }}
+
+      - name: Configure
+        env:
+          VALIDATION: ${{ matrix.validation }}
+        run: |
+          cmake -S . -B build -DCMAKE_BUILD_TYPE="$BUILD_TYPE" \
+            -DAZOTH_RHI_TEST_VALIDATION_MODE="$VALIDATION" \
+            -DAZOTH_CORE_DEV_BUILD=ON
+
+      - name: Build
+        run: cmake --build build --config "$BUILD_TYPE"
+
+      # The first two variables pin the suites. The last two pin backend_selection.
+      - name: Test
+        env:
+          BACKEND: ${{ matrix.target.backend }}
+        run: |
+          AZOTH_RHI_TEST_BACKENDS="$BACKEND" \
+          AZOTH_RHI_TEST_REQUIRE_BACKENDS="$BACKEND" \
+          AZOTH_RHI_BACKEND="$BACKEND" \
+          AZOTH_RHI_BACKEND_FORCE=1 \
+            ctest --test-dir build -C "$BUILD_TYPE" --output-on-failure
+
+      - name: Install
+        env:
+          INSTALL_PREFIX: ${{ runner.temp }}/azoth-rhi-install
+        run: cmake --install build --config "$BUILD_TYPE" --prefix "$INSTALL_PREFIX"
+
+  ci-passed:
+    name: CI passed
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    needs: [build-and-test]
+    if: always() && github.event.repository.visibility == 'public'
+    steps:
+      - name: Check the matrix result
+        env:
+          RESULT: ${{ needs.build-and-test.result }}
+        run: |
+          echo "build-and-test: $RESULT"
+          [ "$RESULT" = "success" ]

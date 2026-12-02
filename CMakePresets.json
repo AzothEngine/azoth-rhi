@@ -1,0 +1,191 @@
+{
+  "version": 11,
+  "cmakeMinimumRequired": {
+    "major": 4,
+    "minor": 3,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/out/${presetName}",
+      "cacheVariables": {
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+      }
+    },
+    {
+      "name": "dev",
+      "displayName": "Dev (Debug, everything on)",
+      "description": "Debug build with tests and benchmarks.",
+      "inherits": "base",
+      "binaryDir": "${sourceDir}/out/clang",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "AZOTH_RHI_BUILD_TESTS": "ON",
+        "AZOTH_RHI_BUILD_BENCHMARKS": "ON"
+      }
+    },
+    {
+      "name": "release",
+      "displayName": "Release",
+      "description": "Optimized build with tests disabled.",
+      "inherits": "base",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "AZOTH_RHI_BUILD_TESTS": "OFF",
+        "AZOTH_RHI_BUILD_BENCHMARKS": "ON"
+      }
+    },
+    {
+      "name": "metal3",
+      "displayName": "Metal 3 only",
+      "description": "Build only the Metal 3 hardware backend.",
+      "inherits": "dev",
+      "binaryDir": "${sourceDir}/out/metal3",
+      "cacheVariables": {
+        "AZOTH_RHI_BACKEND_METAL": "ON",
+        "AZOTH_RHI_BACKEND_METAL4": "OFF",
+        "AZOTH_RHI_BACKEND_VULKAN": "OFF",
+        "AZOTH_RHI_DEFAULT_BACKEND": "metal"
+      },
+      "condition": {
+        "type": "equals",
+        "lhs": "${hostSystemName}",
+        "rhs": "Darwin"
+      }
+    },
+    {
+      "name": "metal4",
+      "displayName": "Metal 4 only",
+      "description": "Build only the Metal 4 hardware backend.",
+      "inherits": "dev",
+      "binaryDir": "${sourceDir}/out/metal4",
+      "cacheVariables": {
+        "AZOTH_RHI_BACKEND_METAL": "OFF",
+        "AZOTH_RHI_BACKEND_METAL4": "ON",
+        "AZOTH_RHI_BACKEND_VULKAN": "OFF",
+        "AZOTH_RHI_DEFAULT_BACKEND": "metal4"
+      },
+      "condition": {
+        "type": "equals",
+        "lhs": "${hostSystemName}",
+        "rhs": "Darwin"
+      }
+    },
+    {
+      "name": "xcode",
+      "displayName": "Xcode project",
+      "description": "Generates an .xcodeproj for Xcode and its Metal frame capture. The configuration is chosen at build time.",
+      "generator": "Xcode",
+      "binaryDir": "${sourceDir}/out/xcode",
+      "cacheVariables": {
+        "CMAKE_CONFIGURATION_TYPES": "Debug;RelWithDebInfo",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+        "CMAKE_XCODE_GENERATE_SCHEME": "ON",
+        "AZOTH_RHI_BUILD_TESTS": "ON",
+        "AZOTH_RHI_BUILD_BENCHMARKS": "ON"
+      },
+      "condition": {
+        "type": "equals",
+        "lhs": "${hostSystemName}",
+        "rhs": "Darwin"
+      }
+    },
+    {
+      "name": "no-exceptions",
+      "displayName": "No exceptions",
+      "description": "Build the library without exceptions.",
+      "inherits": "dev",
+      "binaryDir": "${sourceDir}/out/no-exceptions",
+      "cacheVariables": {
+        "AZOTH_RHI_NO_EXCEPTIONS": "ON"
+      }
+    },
+    {
+      "name": "shared",
+      "displayName": "Shared library",
+      "description": "A shared build with hidden visibility. It finds a missing AZO_RHI_API.",
+      "inherits": "dev",
+      "binaryDir": "${sourceDir}/out/shared",
+      "cacheVariables": {
+        "BUILD_SHARED_LIBS": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "dev",
+      "configurePreset": "dev"
+    },
+    {
+      "name": "release",
+      "configurePreset": "release"
+    },
+    {
+      "name": "xcode",
+      "configurePreset": "xcode",
+      "configuration": "Debug"
+    },
+    {
+      "name": "metal3",
+      "configurePreset": "metal3"
+    },
+    {
+      "name": "metal4",
+      "configurePreset": "metal4"
+    },
+    {
+      "name": "no-exceptions",
+      "configurePreset": "no-exceptions"
+    },
+    {
+      "name": "shared",
+      "configurePreset": "shared"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "dev",
+      "configurePreset": "dev",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "jobs": 4
+      }
+    },
+    {
+      "name": "xcode",
+      "configurePreset": "xcode",
+      "configuration": "Debug",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "jobs": 4
+      }
+    },
+    {
+      "name": "metal3",
+      "configurePreset": "metal3",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "jobs": 4
+      }
+    },
+    {
+      "name": "metal4",
+      "configurePreset": "metal4",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "jobs": 4
+      }
+    }
+  ]
+}

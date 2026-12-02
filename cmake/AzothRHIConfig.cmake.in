@@ -1,0 +1,65 @@
+# Copyright (c) 2026 Ian Pike.
+# SPDX-License-Identifier: LicenseRef-Azoth-Public-1.0 OR LicenseRef-Azoth-Commercial
+#
+# Licensed under the Azoth Public License, Version 1.0 (the "License"). You may
+# not use this file except in compliance with the License. You may obtain a copy
+# of the License in LICENSES/LicenseRef-Azoth-Public-1.0.txt or in a LICENSE
+# file at the root of the repository or package that contains this file.
+#
+# Unless a Commercial License covers it, copying, modifying, distributing,
+# deploying, installing, or running this file, or Training an AI System on it,
+# with notice of the License accepts the License as its Section 8 provides. The
+# License allows noncommercial use only, requires everything built from this
+# file, including trained models and their weights, to be shared under the
+# License with its source, and forbids Military Use and License Washing. Text
+# and data mining of this file is reserved under Section 11.5 of the License.
+#
+# This file is provided "AS IS", WITHOUT WARRANTY OF ANY KIND. See the License
+# for the terms governing it.
+#
+# Commercial licensing: ianpike98cs@gmail.com.
+
+@PACKAGE_INIT@
+
+# Consumers use compiled backend flags for dependency selection and rhi::available_backends at runtime.
+set(AzothRHI_BACKEND_VULKAN @AZOTH_RHI_BACKEND_VULKAN@)
+set(AzothRHI_BACKEND_D3D12 @AZOTH_RHI_BACKEND_D3D12@)
+set(AzothRHI_BACKEND_METAL @AZOTH_RHI_BACKEND_METAL@)
+
+set(AzothRHI_ENABLE_PROFILING @AZOTH_RHI_ENABLE_PROFILING@)
+
+# Define the PIX target before importing a build with the PIX sink enabled.
+set(AzothRHI_PIX @AZOTH_RHI_PIX@)
+set(AzothRHI_PIX_TARGET @AZOTH_RHI_PIX_TARGET@)
+
+# A discovered Tracy client enables this sink and must resolve when importing the package.
+set(AzothRHI_TRACY_ENABLED @AZOTH_RHI_TRACY_ENABLED@)
+set(AzothRHI_TRACY_TARGET @AZOTH_RHI_TRACY_TARGET@)
+set(AzothRHI_TRACY_VERSION "@AZOTH_RHI_TRACY_VERSION@")
+
+include(CMakeFindDependencyMacro)
+find_dependency(AzothBase)
+find_dependency(AzothCore)
+@AZOTH_RHI_IMGUI_DEPENDENCY@
+if(AzothRHI_TRACY_ENABLED AND NOT TARGET Tracy::TracyClient)
+    if(AzothRHI_TRACY_VERSION)
+        find_dependency(Tracy ${AzothRHI_TRACY_VERSION} EXACT CONFIG)
+    else()
+        find_dependency(Tracy CONFIG)
+    endif()
+elseif(AzothRHI_TRACY_ENABLED AND AzothRHI_TRACY_VERSION AND Tracy_VERSION
+        AND NOT Tracy_VERSION VERSION_EQUAL AzothRHI_TRACY_VERSION)
+    set(AzothRHI_FOUND FALSE)
+    set(AzothRHI_NOT_FOUND_MESSAGE
+            "AzothRHI was built against Tracy ${AzothRHI_TRACY_VERSION}, but this project defines Tracy::TracyClient from Tracy ${Tracy_VERSION}.")
+    return()
+endif()
+
+include("${CMAKE_CURRENT_LIST_DIR}/AzothRHITargets.cmake")
+
+# azoth_rhi_add_backend_module builds a loadable module and checks it after each link.
+include("${CMAKE_CURRENT_LIST_DIR}/azoth_rhi_module.cmake")
+
+# Link azoth::rhi-native-vulkan for azoth/rhi/native/vulkan_native.hpp. Plain azoth::rhi exposes no Vulkan SDK headers.
+
+check_required_components(AzothRHI)

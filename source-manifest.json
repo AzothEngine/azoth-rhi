@@ -1,0 +1,2270 @@
+{
+  "version": 2,
+  "files": {
+    ".clang-format": {
+      "sha256": "0d7b42de59caae7e83218ee161627ef53b88ab5613cbddd2df94461a039f9891",
+      "source": "azoth/packages/libs/rhi/.clang-format"
+    },
+    ".clang-tidy": {
+      "sha256": "62e7b762188d599f5deb9b2729eca3aebb7322aa27808aec9579ceea41381f70",
+      "source": "azoth/packages/libs/rhi/.clang-tidy"
+    },
+    ".gitattributes": {
+      "sha256": "378610efa55341b161f8db1911c40b06bf3c62f4135802c5c53a1bb3e84c2f95",
+      "source": "azoth/packages/libs/rhi/.gitattributes"
+    },
+    ".github/ISSUE_TEMPLATE/bug_report.yml": {
+      "sha256": "27ca0ecc42316df0d0305220d7a49f3e1b206e4e7de1c67cf26ad28e91c80764",
+      "source": "azoth/packages/libs/rhi/.github/ISSUE_TEMPLATE/bug_report.yml"
+    },
+    ".github/ISSUE_TEMPLATE/feature_request.yml": {
+      "sha256": "5324d07e84ccaa8b0ceedbc4004f64be265f4927668111a75b324b033e69c18d",
+      "source": "azoth/packages/libs/rhi/.github/ISSUE_TEMPLATE/feature_request.yml"
+    },
+    ".github/PULL_REQUEST_TEMPLATE.md": {
+      "sha256": "762b58fd6284feea6b901b54eec88c6afb101987465d36af0a25745f0ba8e9ff",
+      "source": "azoth/packages/libs/rhi/.github/PULL_REQUEST_TEMPLATE.md"
+    },
+    ".github/actions/setup-build/action.yml": {
+      "sha256": "fca2f2d6b44448f629d273efdb11ca0e1f5e09950400a342a180d8c9352d1212",
+      "source": "azoth/packages/common/.github/actions/setup-build/action.yml"
+    },
+    ".github/labeler.yml": {
+      "sha256": "d56430ffde647d9eb662ae99f3f4ce784e988267bd132a152522bd47c7ae79d1",
+      "source": "azoth/packages/libs/rhi/.github/labeler.yml"
+    },
+    ".github/scripts/cla.py": {
+      "sha256": "9ef37ffeb681523732a40866f0fc487d43d98cd00e8825456eabfe70cdbf99dd",
+      "source": ".github/scripts/cla.py"
+    },
+    ".github/workflows/benchmarks.yml": {
+      "sha256": "09c78a1248b2b3856046cf85af0acabb575fc749b5b61ca72438bd2a60199628",
+      "source": "azoth/packages/libs/rhi/.github/workflows/benchmarks.yml"
+    },
+    ".github/workflows/build-options.yml": {
+      "sha256": "269bde471314f338b999af94928b4f752666f56b3728b98b6337e80457985f01",
+      "source": "azoth/packages/libs/rhi/.github/workflows/build-options.yml"
+    },
+    ".github/workflows/ci.yml": {
+      "sha256": "1d3ee2dfd8c42a41ae65cbc8fca2774fbb96811288d8ffad5e9b1c326c804217",
+      "source": "azoth/packages/libs/rhi/.github/workflows/ci.yml"
+    },
+    ".github/workflows/cla.yml": {
+      "sha256": "3d0d3205ef0fde047a7f0d2ddcb1f0d1cc8da7237cfd1be045ae3c1c010578ec",
+      "source": "azoth/packages/common/.github/workflows/cla.yml"
+    },
+    ".github/workflows/labels.yml": {
+      "sha256": "f99345ff640baef8667a47916150f260c631572282f25f9a6db3447098f75f36",
+      "source": "azoth/packages/libs/rhi/.github/workflows/labels.yml"
+    },
+    ".gitignore": {
+      "sha256": "52207186943c5bbaa6ed3c9ab48d24135cb58da8df8d153180e0426fb471c977",
+      "source": "azoth/packages/libs/rhi/.gitignore"
+    },
+    "CLA-SIGNING.md": {
+      "sha256": "094610cc69fd6a6a915aa54c3fa1da9559644a9c24322fb7423375bcb17cf23d",
+      "source": "azoth/packages/docs/CLA-SIGNING.md"
+    },
+    "CLA.md": {
+      "sha256": "96dd3a00af6f1b2691d4c1ae7e6819ab922378060ccb8abb236696f2a97d4380",
+      "source": "azoth/packages/docs/CLA.md"
+    },
+    "CMakeLists.txt": {
+      "sha256": "c98aa588eb6efc0bc29338b996feb59e6ecc7590062e4a8ed0c4e00b0fb1e761",
+      "source": "azoth/packages/libs/rhi/CMakeLists.txt"
+    },
+    "CMakePresets.json": {
+      "sha256": "655455c973e18001d6d57ca502939441813ab4e78cbe68e9df70fe245239df3c",
+      "source": "azoth/packages/libs/rhi/CMakePresets.json"
+    },
+    "CONTRIBUTING-EXT.md": {
+      "sha256": "1012e25a375308f2e6b2ec5dba2e1f6710b394f4bde7032d74bf04698bde8a0f",
+      "source": "azoth/packages/libs/rhi/CONTRIBUTING-EXT.md"
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "c18a93870045e6fd6f6cdfe0913a8328792a50d7e59142624ffbcde0bf947118",
+      "source": "azoth/packages/docs/CONTRIBUTING.md"
+    },
+    "LICENSE": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Commercial.txt": {
+      "sha256": "9c72ba5db9c08c477520b8c211a23819eca1961b2020cf60036596f749287831",
+      "source": "LICENSES/LicenseRef-Azoth-Commercial.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Public-1.0.txt": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "NOTICE": {
+      "sha256": "371c43888959664fdefd9f33f6840818336f96a9d0520e1fa8345fc683a11e7b",
+      "source": "azoth/packages/libs/rhi/NOTICE"
+    },
+    "README.md": {
+      "sha256": "81ef284de47f9215c3585f9de64ea908437522f4f460af43168f1603770713bb",
+      "source": "azoth/packages/libs/rhi/README.md"
+    },
+    "benchmarks/.clang-tidy": {
+      "sha256": "ecad7148139056fba9e0a081b98b761a9092694712cbbc7d6dd92a1a0db60e79",
+      "source": "azoth/benchmarks/rhi/.clang-tidy"
+    },
+    "benchmarks/CMakeLists.txt": {
+      "sha256": "520d9094a2ed6c23b3d4106d29c79bfe3eb13b88a73f81e385526eb950c9bb8d",
+      "source": "azoth/benchmarks/rhi/CMakeLists.txt"
+    },
+    "benchmarks/dispatch/indirect.cpp": {
+      "sha256": "ef8195c026b1276f4c621b7b3ccedd2b298c07a1b58abe56908c65e665d8328f",
+      "source": "azoth/benchmarks/rhi/dispatch/indirect.cpp"
+    },
+    "benchmarks/dispatch/indirect.hpp": {
+      "sha256": "94709f41230a4f8e6c56a9bc64527980667537ee940d4ab6d377a7d0518433aa",
+      "source": "azoth/benchmarks/rhi/dispatch/indirect.hpp"
+    },
+    "benchmarks/dispatch/main.cpp": {
+      "sha256": "7f2c2c91c28dd239f64de423a416182f2057182818ff3f798177ec14432d06f4",
+      "source": "azoth/benchmarks/rhi/dispatch/main.cpp"
+    },
+    "benchmarks/native_delta/main.cpp": {
+      "sha256": "b1953f5b05246de1b1f5a1ef50637f46ac735eed8732cf97dfbadfd43dcd9ea7",
+      "source": "azoth/benchmarks/rhi/native_delta/main.cpp"
+    },
+    "benchmarks/native_delta/native/arms.cpp": {
+      "sha256": "a3aa7dd9bc841469f6fa5f4a733dbdce7c30a020c1e37f25736e96ec418ddcb3",
+      "source": "azoth/benchmarks/rhi/native_delta/native/arms.cpp"
+    },
+    "benchmarks/native_delta/native/arms.hpp": {
+      "sha256": "276e0939f745f6e1783a931937392996917f62a16506c941f19f7cd5032eb17d",
+      "source": "azoth/benchmarks/rhi/native_delta/native/arms.hpp"
+    },
+    "benchmarks/native_delta/native/backend_arms.hpp": {
+      "sha256": "60313bfbc0c446f3da96d93d1e0f2c68b21787badfd8d137455f4b6795de6e03",
+      "source": "azoth/benchmarks/rhi/native_delta/native/backend_arms.hpp"
+    },
+    "benchmarks/native_delta/native/d3d12_arm.cpp": {
+      "sha256": "50e62724b5b405f744da84c55f28631d9f7e126bdc06c10db4e4337c2135c1e3",
+      "source": "azoth/benchmarks/rhi/native_delta/native/d3d12_arm.cpp"
+    },
+    "benchmarks/native_delta/native/metal_arm.cpp": {
+      "sha256": "1e41fd4b4ac1ab22f69c06a15b3f88e4050ee20b5d96d0f6fb5b5e25f49aa4f6",
+      "source": "azoth/benchmarks/rhi/native_delta/native/metal_arm.cpp"
+    },
+    "benchmarks/native_delta/native/vulkan_arm.cpp": {
+      "sha256": "c4ae8849041771fb58afdf14b5719f0e17c82dbaf44b008d53545a9c27a4ca44",
+      "source": "azoth/benchmarks/rhi/native_delta/native/vulkan_arm.cpp"
+    },
+    "benchmarks/recording/main.cpp": {
+      "sha256": "691534974859e18aec0cfe63c43508e8ccbdc561619ca9ee29193b060723598c",
+      "source": "azoth/benchmarks/rhi/recording/main.cpp"
+    },
+    "benchmarks/shared/options.cpp": {
+      "sha256": "b3ae29b6b955b1d19ee9ae09db366d3396fbcb642588cbc98159a9c423bb883a",
+      "source": "azoth/benchmarks/rhi/shared/options.cpp"
+    },
+    "benchmarks/shared/options.hpp": {
+      "sha256": "1332b133309cca86881a68041e867c3dfc9afd3397bfe46676ee4c00462d288f",
+      "source": "azoth/benchmarks/rhi/shared/options.hpp"
+    },
+    "benchmarks/shared/pass_plan.cpp": {
+      "sha256": "cb0eb68c9cad040f5362d96f90f28d8c0c93b22927da6598ff9f070c200f0214",
+      "source": "azoth/benchmarks/rhi/shared/pass_plan.cpp"
+    },
+    "benchmarks/shared/pass_plan.hpp": {
+      "sha256": "9cac2d0ba6e45c3952894092cd547bf7dc087babf20c22521b0fbec8c0171226",
+      "source": "azoth/benchmarks/rhi/shared/pass_plan.hpp"
+    },
+    "benchmarks/shared/shapes.hpp": {
+      "sha256": "7be7feab6dbc48370504f65a81ce74fb870607657b174dc4c8140ad088678c41",
+      "source": "azoth/benchmarks/rhi/shared/shapes.hpp"
+    },
+    "benchmarks/shared/spread_gate.cpp": {
+      "sha256": "111a8541666592374560cabae0ec208566cb33482480226cd55bf4d98afa15ed",
+      "source": "azoth/benchmarks/rhi/shared/spread_gate.cpp"
+    },
+    "benchmarks/shared/spread_gate.hpp": {
+      "sha256": "7b5c2f085e34cb8d2fb4494338bd452d1bd2431a3c453f0df092f1bc3c3c5a70",
+      "source": "azoth/benchmarks/rhi/shared/spread_gate.hpp"
+    },
+    "cmake/AzothAppleLink.cmake": {
+      "sha256": "5e96831f5c60bcef96105901ba943b6f314c36f4cb5de9a8251cb20f1ecb72dd",
+      "source": "azoth/packages/cmake/AzothAppleLink.cmake"
+    },
+    "cmake/AzothApplyPatches.cmake": {
+      "sha256": "231398e8f38a1c868075c07dd2c0cd90ad6f88f9267931b588636f042b9930a3",
+      "source": "azoth/packages/cmake/AzothApplyPatches.cmake"
+    },
+    "cmake/AzothLibrary.cmake": {
+      "sha256": "994cf2793ee3fc4c9ffc48597eeefd86cc72256fdb6b573b89fb4f6109cf2873",
+      "source": "azoth/packages/cmake/AzothLibrary.cmake"
+    },
+    "cmake/AzothPublicSources.cmake": {
+      "sha256": "b9c2cece22d72f892984632a3521916ab7c83e697d4cdc09a27017413d8ed604",
+      "source": "azoth/packages/common/cmake/AzothPublicSources.cmake"
+    },
+    "cmake/AzothRHIConfig.cmake.in": {
+      "sha256": "47d386d32f0f6a3fce320d9fb5f1728068148b8ba56504e47cb4ff44ad2c79e4",
+      "source": "azoth/packages/libs/rhi/cmake/AzothRHIConfig.cmake.in"
+    },
+    "cmake/Sources.cmake": {
+      "sha256": "169251ab5d7b9e9fda142e8526d1f29197541c257a6df75d6ac3211766e7e73a",
+      "source": "azoth/packages/libs/rhi/cmake/Sources.cmake"
+    },
+    "cmake/azoth_rhi_backend_locks.cmake": {
+      "sha256": "7134c3af8b53fc308e2d5d264f575e749ea4e33214218bb9f49d5a0ea4fb85f2",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_backend_locks.cmake"
+    },
+    "cmake/azoth_rhi_backends.cmake": {
+      "sha256": "93c442decd319dc34804dcba2f215a9dbe18c4a2d8612a75025fe83b435e6ab8",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_backends.cmake"
+    },
+    "cmake/azoth_rhi_boundary.cmake": {
+      "sha256": "230380a8735d13c0f551b81aecf21c596df37a07097032f87a29e499f3040868",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_boundary.cmake"
+    },
+    "cmake/azoth_rhi_compiler_cache.cmake": {
+      "sha256": "e0ffcd81112a3ca2744f28578ae78274ecc1a724eed54652285d25a2ec092453",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_compiler_cache.cmake"
+    },
+    "cmake/azoth_rhi_consumer_check.cmake": {
+      "sha256": "8764bbde510746158c9fa09449c7f79720da524021148fe710e173cc5830eee2",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_consumer_check.cmake"
+    },
+    "cmake/azoth_rhi_dependencies.cmake": {
+      "sha256": "a5ff1c927912e4982fe7d134a895df2323e00bb7f0a788c38182ce0689a79f24",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_dependencies.cmake"
+    },
+    "cmake/azoth_rhi_diagnostics.cmake": {
+      "sha256": "f12d0dcb428c979f16ef343f8bb05aed9f06dee14f9333b4132d7a1ac58f9469",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_diagnostics.cmake"
+    },
+    "cmake/azoth_rhi_embed_shader.cmake": {
+      "sha256": "a88ef8088f1870b6d8f088087338ff29cd51c0078a24e17c637d3477632bf447",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_embed_shader.cmake"
+    },
+    "cmake/azoth_rhi_imgui.cmake": {
+      "sha256": "af4c245f5c2fd37d0fc61516c71654f5225a3669a153f692ccb9b2f70d54dde3",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_imgui.cmake"
+    },
+    "cmake/azoth_rhi_impl_casts.cmake": {
+      "sha256": "2dde82e199d6e596204e18ff60d6df912df89baab8ab6f27632bc386ea19f1aa",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_impl_casts.cmake"
+    },
+    "cmake/azoth_rhi_key_functions.cmake": {
+      "sha256": "3b894dba941a9b68eedf94d49650e361c9d7a884a81a52fc4faa365fffdfa4e9",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_key_functions.cmake"
+    },
+    "cmake/azoth_rhi_library.cmake": {
+      "sha256": "b7592582ab66039e1216820f74b6abefe1ce40310531ec3435712056f51ebf89",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_library.cmake"
+    },
+    "cmake/azoth_rhi_module.cmake": {
+      "sha256": "344b1df468866e6c9b721634eec71d1acced4450a36b91f14f39bb2aee27398a",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_module.cmake"
+    },
+    "cmake/azoth_rhi_module_check.cmake": {
+      "sha256": "5bf7efd87d4b9bf476112fdd7f04315c91a80cb968657d92434d66992639f30b",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_module_check.cmake"
+    },
+    "cmake/azoth_rhi_profiling.cmake": {
+      "sha256": "3203f3d3cbe3357d88db9cf5f75673a876f7a65be88929442118d59e4dc4eae8",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_profiling.cmake"
+    },
+    "cmake/azoth_rhi_public_headers.cmake": {
+      "sha256": "1beaa15ccb09653043240b1560ecccfe8250e052e63bb0f0fdf44fa97ede4347",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_public_headers.cmake"
+    },
+    "cmake/azoth_rhi_sanitizers.cmake": {
+      "sha256": "6545d246ec48d2c1ef66bed60614d4579ee59c2b9dd603dbd5759db99b40e629",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_sanitizers.cmake"
+    },
+    "cmake/azoth_rhi_shader_tools.cmake": {
+      "sha256": "c10a2bf53079e09fdb3694cf5bc7971ef9fc432a033a5d177dc4516e082ee96d",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_shader_tools.cmake"
+    },
+    "cmake/azoth_rhi_source_gates.cmake": {
+      "sha256": "5676d17f9634bb2a58179eec9e5dbaa5a6f4286f1c7151b1da98e604ae452818",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_source_gates.cmake"
+    },
+    "cmake/azoth_rhi_test_helpers.cmake": {
+      "sha256": "7f21d28571bb7fd01e080aa6350493c5e8ee6ed900ef553079e0e9b487642fa9",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_test_helpers.cmake"
+    },
+    "cmake/azoth_rhi_test_modules.cmake": {
+      "sha256": "dccce528ac70b5df5a9870730964611dd9009590b54673f72d3972c8079f29e0",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_test_modules.cmake"
+    },
+    "cmake/azoth_rhi_test_options.cmake": {
+      "sha256": "527c00c3fb0b5d2d3a8be5f23556d31526382fc9c22f59b44460868c6545bb84",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_test_options.cmake"
+    },
+    "cmake/azoth_rhi_test_sinks.cmake": {
+      "sha256": "c74fbbf81dd7a723536f4f885b231287e73593bd9de731047b4570c7574bd89d",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_test_sinks.cmake"
+    },
+    "cmake/azoth_rhi_test_targets.cmake": {
+      "sha256": "d41c8af87864f577313c5307a52c5786082c89855f136dc8c1e6a4a50179764d",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_test_targets.cmake"
+    },
+    "cmake/azoth_rhi_tracy_metal.cmake": {
+      "sha256": "b580c195789f47178be96e9411ac9444fa552ef0eadb4240290b2103ab9e7b7e",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_tracy_metal.cmake"
+    },
+    "cmake/azoth_rhi_utils.cmake": {
+      "sha256": "84fed947ffc3802a723d8ff4c6bf89729d794df716deebde49da0d9030ce2055",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_utils.cmake"
+    },
+    "cmake/azoth_rhi_version.cmake": {
+      "sha256": "96d35ed463b0ee828e2ed744515342c79a0782de2b4ba957fc937d03940fd3cc",
+      "source": "azoth/packages/libs/rhi/cmake/azoth_rhi_version.cmake"
+    },
+    "cmake/in/version_numbers.hpp.in": {
+      "sha256": "a6d5b2c34a718117f40f8d5add63e63ec20e93231939f957720817b710f9957e",
+      "source": "azoth/packages/libs/rhi/cmake/in/version_numbers.hpp.in"
+    },
+    "cmake/support/tracy_lifetime.hpp": {
+      "sha256": "cebe7fc119858c836c2e88c454ef0e29c4d68471abf8c5dce70930c301535866",
+      "source": "azoth/packages/libs/rhi/cmake/support/tracy_lifetime.hpp"
+    },
+    "docs/guides.md": {
+      "sha256": "78915b3692921d4093168df136ea17fac808901b61ee93e6ef01323d69e4c83d",
+      "source": "azoth/packages/libs/rhi/docs/guides.md"
+    },
+    "docs/index.md": {
+      "sha256": "c129cb8db0df6bbe4ef27896fee2f7d6d4b9914f0824605779880fe8a49b4f24",
+      "source": "azoth/packages/libs/rhi/docs/index.md"
+    },
+    "docs/options.md": {
+      "sha256": "117b66e55bb0363f2355dea6b20476b06f1a0ee50960f6af4b059f87745ad445",
+      "source": "azoth/packages/libs/rhi/docs/options.md"
+    },
+    "docs/overview.md": {
+      "sha256": "bdf47965cb30e6e5b75abded07d34bf2f299bb5424e56775098c57e06a02864e",
+      "source": "azoth/packages/libs/rhi/docs/overview.md"
+    },
+    "lib/include/azoth/rhi/backend/__detail/resource_tables.hpp": {
+      "sha256": "3a98997597d71cb2a9afd2bedbdc917506b179fbdbffb95a3a98a519b6641b87",
+      "source": "azoth/lib/include/azoth/rhi/backend/__detail/resource_tables.hpp"
+    },
+    "lib/include/azoth/rhi/backend/__detail/table_validation.hpp": {
+      "sha256": "81b8e40a291e56b2457d59f78d9f4b6223e6cfe3f0c44e4fab9ee01c9bc23153",
+      "source": "azoth/lib/include/azoth/rhi/backend/__detail/table_validation.hpp"
+    },
+    "lib/include/azoth/rhi/backend/allocation_tracker.hpp": {
+      "sha256": "79e664f6675589f0b40fd3fee4294622434b73234699aa8917fc955a75020d8a",
+      "source": "azoth/lib/include/azoth/rhi/backend/allocation_tracker.hpp"
+    },
+    "lib/include/azoth/rhi/backend/blocks/command_list.hpp": {
+      "sha256": "ca301108fe95d7e5401cc24870491cb7e10ac92c8eb22f57d505802354d301bc",
+      "source": "azoth/lib/include/azoth/rhi/backend/blocks/command_list.hpp"
+    },
+    "lib/include/azoth/rhi/backend/blocks/command_pool.hpp": {
+      "sha256": "986093caf2b88a3986f6451a67a1b42c4f570bbaf0900ed99e48a6b1d7ca2d8e",
+      "source": "azoth/lib/include/azoth/rhi/backend/blocks/command_pool.hpp"
+    },
+    "lib/include/azoth/rhi/backend/blocks/common.hpp": {
+      "sha256": "cb447cb70868f89c6f227c76890e191936d4b8e19e782288d6507e8784b7b6e2",
+      "source": "azoth/lib/include/azoth/rhi/backend/blocks/common.hpp"
+    },
+    "lib/include/azoth/rhi/backend/blocks/descriptor_arena.hpp": {
+      "sha256": "468aea2aa408da53c26b14cc849a9e7936e496070c8f1458d7a31b879846289a",
+      "source": "azoth/lib/include/azoth/rhi/backend/blocks/descriptor_arena.hpp"
+    },
+    "lib/include/azoth/rhi/backend/blocks/device.hpp": {
+      "sha256": "e8725b44dee80a9c90b4632e303fcc8b1cc078e08ad84c2b861955a83212bb7a",
+      "source": "azoth/lib/include/azoth/rhi/backend/blocks/device.hpp"
+    },
+    "lib/include/azoth/rhi/backend/blocks/instance.hpp": {
+      "sha256": "71069e9938dc37d47af7516ff9f02e8c47a49c29abd11e9f2a7594b1de64c5e6",
+      "source": "azoth/lib/include/azoth/rhi/backend/blocks/instance.hpp"
+    },
+    "lib/include/azoth/rhi/backend/blocks/native_object.hpp": {
+      "sha256": "c150d48c095856e03ed2574d8391ee3a175a8ecf0c6d5bb05a6b220de3cb2c1f",
+      "source": "azoth/lib/include/azoth/rhi/backend/blocks/native_object.hpp"
+    },
+    "lib/include/azoth/rhi/backend/blocks/queue.hpp": {
+      "sha256": "6dcf34d0a2518ea4e6ffd3c1c839960b88a4f52b16bc95715e99b4e685106579",
+      "source": "azoth/lib/include/azoth/rhi/backend/blocks/queue.hpp"
+    },
+    "lib/include/azoth/rhi/backend/blocks/swapchain.hpp": {
+      "sha256": "66ce4877f29c1152c1a5a453a86cb0143ed24fb1c54418687521ca4a9cd7e8cd",
+      "source": "azoth/lib/include/azoth/rhi/backend/blocks/swapchain.hpp"
+    },
+    "lib/include/azoth/rhi/backend/device_tag.hpp": {
+      "sha256": "33428811564832873c232a3088dc3847bf7b6f56ec20484f239df22c4209f5b6",
+      "source": "azoth/lib/include/azoth/rhi/backend/device_tag.hpp"
+    },
+    "lib/include/azoth/rhi/backend/dispatch.hpp": {
+      "sha256": "36c918f951a43c95b7ebd1b9c0e3f7b0b0e896b5c36b4cd89e8c035a2c395b9e",
+      "source": "azoth/lib/include/azoth/rhi/backend/dispatch.hpp"
+    },
+    "lib/include/azoth/rhi/backend/interface.hpp": {
+      "sha256": "79893373217094cbd329cbcd3edc02d3e4a577194b7af063a13510c6a5f1c89f",
+      "source": "azoth/lib/include/azoth/rhi/backend/interface.hpp"
+    },
+    "lib/include/azoth/rhi/backend/support/__detail/blend_state.hpp": {
+      "sha256": "052807abee1d6849cf6b6260df51773855bedde3e11c7c962764fa4b621491e6",
+      "source": "azoth/lib/include/azoth/rhi/backend/support/__detail/blend_state.hpp"
+    },
+    "lib/include/azoth/rhi/backend/support/__detail/resource_record.hpp": {
+      "sha256": "5ee12aa6a3bb8a6a7eec5443c5ae0737c38046af30d384680f0bc88f95e1bb1a",
+      "source": "azoth/lib/include/azoth/rhi/backend/support/__detail/resource_record.hpp"
+    },
+    "lib/include/azoth/rhi/backend/support/__detail/subresource.hpp": {
+      "sha256": "35b2e33d4a6de75950a9aa5460183020e57f8c6743193591e5a6878f5c816970",
+      "source": "azoth/lib/include/azoth/rhi/backend/support/__detail/subresource.hpp"
+    },
+    "lib/include/azoth/rhi/backend/support/bounded_count.hpp": {
+      "sha256": "05a0f260729dbd515632a088f576be340b71477a5f495a486c0531231137d6e3",
+      "source": "azoth/lib/include/azoth/rhi/backend/support/bounded_count.hpp"
+    },
+    "lib/include/azoth/rhi/backend/support/containers.hpp": {
+      "sha256": "ec839685e6c2bc21d8cb49ffef6a93683295df04e359b772ba15a31cfef4fab2",
+      "source": "azoth/lib/include/azoth/rhi/backend/support/containers.hpp"
+    },
+    "lib/include/azoth/rhi/backend/support/format_info.hpp": {
+      "sha256": "13a4b236cee1856ea35a93859065c0ec75563138df730dd25d06eee0745a980a",
+      "source": "azoth/lib/include/azoth/rhi/backend/support/format_info.hpp"
+    },
+    "lib/include/azoth/rhi/backend/support/object_pool.hpp": {
+      "sha256": "93501276686ec159a5a79501480415d00289d7e13ad3d458f32951c350d13f13",
+      "source": "azoth/lib/include/azoth/rhi/backend/support/object_pool.hpp"
+    },
+    "lib/include/azoth/rhi/backend/support/slot_map.hpp": {
+      "sha256": "c05332225e8d53c01d523f50615915429a0cecaaabc75889f78242578059ed7e",
+      "source": "azoth/lib/include/azoth/rhi/backend/support/slot_map.hpp"
+    },
+    "lib/include/azoth/rhi/builders/descriptor_builders.hpp": {
+      "sha256": "0c29c69aaed6ccd9202e81a09aae99f6366736ca018ae100a6373110e033d090",
+      "source": "azoth/lib/include/azoth/rhi/builders/descriptor_builders.hpp"
+    },
+    "lib/include/azoth/rhi/builders/device_builder.hpp": {
+      "sha256": "fa172fea52e750c3c0640004b371bcde29a2f860c02ee3c51c00c37a701c0b2e",
+      "source": "azoth/lib/include/azoth/rhi/builders/device_builder.hpp"
+    },
+    "lib/include/azoth/rhi/builders/pipeline_builders.hpp": {
+      "sha256": "94c666b0bdd02885c6a3b5f933b7a84799cdc6b90427a42399bf793a4e46ba99",
+      "source": "azoth/lib/include/azoth/rhi/builders/pipeline_builders.hpp"
+    },
+    "lib/include/azoth/rhi/builders/query_builders.hpp": {
+      "sha256": "5d75edfc29b4936fb4b1d2d252fa518ccc99791b5003489081fdbdca9f816334",
+      "source": "azoth/lib/include/azoth/rhi/builders/query_builders.hpp"
+    },
+    "lib/include/azoth/rhi/builders/render_builders.hpp": {
+      "sha256": "70f2f50877aefce00cef5a4bcd215cc65360b79d8550d96e9cbbbbf5aa538ad2",
+      "source": "azoth/lib/include/azoth/rhi/builders/render_builders.hpp"
+    },
+    "lib/include/azoth/rhi/builders/resource_builders.hpp": {
+      "sha256": "7a2a8633ef131fa3898c3360a22b0e6bf0b1e3fed83f85e30319fbb502d1c2da",
+      "source": "azoth/lib/include/azoth/rhi/builders/resource_builders.hpp"
+    },
+    "lib/include/azoth/rhi/builders/swapchain_builders.hpp": {
+      "sha256": "44514d59c2891462f6f7d05c4cbff80f4d2013ca2a65ad41674b39fa9889b548",
+      "source": "azoth/lib/include/azoth/rhi/builders/swapchain_builders.hpp"
+    },
+    "lib/include/azoth/rhi/builders/sync_builders.hpp": {
+      "sha256": "7af15e0ceda129f13e922249c35475d12f3e2f9e5fb5668d06bcf3a3b74c52f9",
+      "source": "azoth/lib/include/azoth/rhi/builders/sync_builders.hpp"
+    },
+    "lib/include/azoth/rhi/builders/texture_view_builders.hpp": {
+      "sha256": "f356c68e762d781b37eafc122c60fcf859bbca6e9e4d6fdf93c173ac4c78e9c7",
+      "source": "azoth/lib/include/azoth/rhi/builders/texture_view_builders.hpp"
+    },
+    "lib/include/azoth/rhi/commands/command.hpp": {
+      "sha256": "58012043b6e92e2af0f57d9749124e52efdd46e09586faf2d5568cab0ebb7035",
+      "source": "azoth/lib/include/azoth/rhi/commands/command.hpp"
+    },
+    "lib/include/azoth/rhi/commands/copy_types.hpp": {
+      "sha256": "707310d83129723cf76ba17212781a307740bb515b3b44fd437ecdfde60b1083",
+      "source": "azoth/lib/include/azoth/rhi/commands/copy_types.hpp"
+    },
+    "lib/include/azoth/rhi/commands/frame_ring.hpp": {
+      "sha256": "d8b7efef536a9ac2794d1c6dacae07ba7ff1635a9052eaaf4ea1cbf1fe969c82",
+      "source": "azoth/lib/include/azoth/rhi/commands/frame_ring.hpp"
+    },
+    "lib/include/azoth/rhi/commands/render.hpp": {
+      "sha256": "0167f938f095a6bfc0535f52a39bd3c8e178c82b08945c9b7fdca3504a4a7fdf",
+      "source": "azoth/lib/include/azoth/rhi/commands/render.hpp"
+    },
+    "lib/include/azoth/rhi/commands/sync.hpp": {
+      "sha256": "ef4dbc2d8128d52e4afb20cb29ec128f9149b6e225508c3127be5c79c7a6b23c",
+      "source": "azoth/lib/include/azoth/rhi/commands/sync.hpp"
+    },
+    "lib/include/azoth/rhi/core/api.hpp": {
+      "sha256": "208707f69040873f2163187fcb5fc9e2d82b06e391402503dd1dac2c7ac45f3d",
+      "source": "azoth/lib/include/azoth/rhi/core/api.hpp"
+    },
+    "lib/include/azoth/rhi/core/build_config.hpp": {
+      "sha256": "6fe96a3f453bc409da03f8d745780a829b55c33ce83c1a3dc6424b1d9dede452",
+      "source": "azoth/lib/include/azoth/rhi/core/build_config.hpp"
+    },
+    "lib/include/azoth/rhi/core/c_string.hpp": {
+      "sha256": "f55202256d65fd6e02a5d2e1611d9fafcba80cbcb1e528b1e68096d957715c62",
+      "source": "azoth/lib/include/azoth/rhi/core/c_string.hpp"
+    },
+    "lib/include/azoth/rhi/core/constants.hpp": {
+      "sha256": "868cf8e9badafe0305b65bbaef47c7f796c166c38d3ea73809179096b2c8d375",
+      "source": "azoth/lib/include/azoth/rhi/core/constants.hpp"
+    },
+    "lib/include/azoth/rhi/core/debug_break.hpp": {
+      "sha256": "f4b4a40ccc3339e66d76910eece352c5284c86cd164e9156d5540f95a5cd5bc1",
+      "source": "azoth/lib/include/azoth/rhi/core/debug_break.hpp"
+    },
+    "lib/include/azoth/rhi/core/enums.hpp": {
+      "sha256": "d2f11ab9dce252cc3e05f647c3bdc330533b17e77a317fbcf82d3e19b729ba57",
+      "source": "azoth/lib/include/azoth/rhi/core/enums.hpp"
+    },
+    "lib/include/azoth/rhi/core/external.hpp": {
+      "sha256": "b64042a644066627a367b6429ef076b953beeb0760a73ac7d0a2cfedf64d98f8",
+      "source": "azoth/lib/include/azoth/rhi/core/external.hpp"
+    },
+    "lib/include/azoth/rhi/core/flags.hpp": {
+      "sha256": "21b87140da5cf45cf56ec31a57bade17705ade2fcd44da4deaadeef0f9f477bc",
+      "source": "azoth/lib/include/azoth/rhi/core/flags.hpp"
+    },
+    "lib/include/azoth/rhi/core/handle.hpp": {
+      "sha256": "756dae77114fd9df3b27341cb9d74f9daa6ffff6690368e3bc1f329f5ffdad73",
+      "source": "azoth/lib/include/azoth/rhi/core/handle.hpp"
+    },
+    "lib/include/azoth/rhi/core/hash.hpp": {
+      "sha256": "952d133d568f8afbf468ec51c0dcefbec05c8abb92cb5d0f62845477e031c5dc",
+      "source": "azoth/lib/include/azoth/rhi/core/hash.hpp"
+    },
+    "lib/include/azoth/rhi/core/profiling.hpp": {
+      "sha256": "3ecfd7e8e172f50365ddcc7725f6cfc88bece5577f7882b727bddc6c3a4fa283",
+      "source": "azoth/lib/include/azoth/rhi/core/profiling.hpp"
+    },
+    "lib/include/azoth/rhi/core/resource_handles.hpp": {
+      "sha256": "cd0852dabc935915e7d0c8aa12f3cef3f70dbd6862bd4e978cb6cf999b909b31",
+      "source": "azoth/lib/include/azoth/rhi/core/resource_handles.hpp"
+    },
+    "lib/include/azoth/rhi/core/result.hpp": {
+      "sha256": "d75894a562750cd4f5b5c2ea2723a58fa1901eb51920199316bc580281f2390a",
+      "source": "azoth/lib/include/azoth/rhi/core/result.hpp"
+    },
+    "lib/include/azoth/rhi/core/version.hpp": {
+      "sha256": "79a0a2d3ba6ef88c427476f9038868de7a2bf962b2ef5c20d12d9cc483da0ca8",
+      "source": "azoth/lib/include/azoth/rhi/core/version.hpp"
+    },
+    "lib/include/azoth/rhi/device/api_tags.hpp": {
+      "sha256": "f120c9e4e212012e95948448eb9a88c5cbd037ad9cd57e8fdbfe7c1c86274552",
+      "source": "azoth/lib/include/azoth/rhi/device/api_tags.hpp"
+    },
+    "lib/include/azoth/rhi/device/device.hpp": {
+      "sha256": "c96e3859c1d43957dce7d52e1763ab10b873c67175ee93fb37b22a9c1d0fda17",
+      "source": "azoth/lib/include/azoth/rhi/device/device.hpp"
+    },
+    "lib/include/azoth/rhi/device/selection.hpp": {
+      "sha256": "31f451be0a44b11f0adc22f5fe4a9c70172c1cf5d3ccd6bba800443ba2ef4d40",
+      "source": "azoth/lib/include/azoth/rhi/device/selection.hpp"
+    },
+    "lib/include/azoth/rhi/device/threading.hpp": {
+      "sha256": "507017bf2fb52eadf1e072d5fad158a0e1e9de3ccd7839f1f42a8a578e332e91",
+      "source": "azoth/lib/include/azoth/rhi/device/threading.hpp"
+    },
+    "lib/include/azoth/rhi/host/allocator.hpp": {
+      "sha256": "8220f06480103d9310c81f7d0af5ac09e84b70fcddb3d208a7caeecac051e50b",
+      "source": "azoth/lib/include/azoth/rhi/host/allocator.hpp"
+    },
+    "lib/include/azoth/rhi/host/presentation_backend.hpp": {
+      "sha256": "dab218f76ccc104675c9209e605842cbad5920a2147a7e953c22a2fe27a02ff9",
+      "source": "azoth/lib/include/azoth/rhi/host/presentation_backend.hpp"
+    },
+    "lib/include/azoth/rhi/host/profiler.hpp": {
+      "sha256": "99ae82db7807898c0ae8e8cb6609cf75daf9e0ba5459fc63c7e9805bfd9a8c5e",
+      "source": "azoth/lib/include/azoth/rhi/host/profiler.hpp"
+    },
+    "lib/include/azoth/rhi/host/surface_source.hpp": {
+      "sha256": "a9527b033af756bfca9063099353b08c58468f61be4aa6c8ee973721a9a1c28c",
+      "source": "azoth/lib/include/azoth/rhi/host/surface_source.hpp"
+    },
+    "lib/include/azoth/rhi/host/tracy_profiler.hpp": {
+      "sha256": "dc0c06a4fe9b0ac400d93734508b0f784aed48ee351230769988c74811b8c11d",
+      "source": "azoth/lib/include/azoth/rhi/host/tracy_profiler.hpp"
+    },
+    "lib/include/azoth/rhi/imgui/renderer.hpp": {
+      "sha256": "1267cf3d6fac089f0461fed8bb367f7ceead90bd667280205580f6ea11826ad7",
+      "source": "azoth/lib/include/azoth/rhi/imgui/renderer.hpp"
+    },
+    "lib/include/azoth/rhi/module/abi_stamp.hpp": {
+      "sha256": "877186c72d845c5ddd3fb95642d57c2364252d0690336c8ea7f4d9cc2063ed21",
+      "source": "azoth/lib/include/azoth/rhi/module/abi_stamp.hpp"
+    },
+    "lib/include/azoth/rhi/module/backend_module.hpp": {
+      "sha256": "8cf17f7443cccd1d9ea5cfc16d792d16452a4d5bcf74c4390eef1ff88afaffa2",
+      "source": "azoth/lib/include/azoth/rhi/module/backend_module.hpp"
+    },
+    "lib/include/azoth/rhi/module/entry_point.hpp": {
+      "sha256": "d634db84bf3a8dc68bf06f196f39ab0c18fc1311dcf371b0a71d6b6d3577279b",
+      "source": "azoth/lib/include/azoth/rhi/module/entry_point.hpp"
+    },
+    "lib/include/azoth/rhi/native/d3d12_config.hpp": {
+      "sha256": "8aee716437f6dd43208209e2c395b44c67c3dec52a32e602d586a9586552a5cb",
+      "source": "azoth/lib/include/azoth/rhi/native/d3d12_config.hpp"
+    },
+    "lib/include/azoth/rhi/native/d3d12_native.hpp": {
+      "sha256": "c036d623920f3c4f3aaa41720fdeca37530cb5044144c54cc8f04c1273352bfa",
+      "source": "azoth/lib/include/azoth/rhi/native/d3d12_native.hpp"
+    },
+    "lib/include/azoth/rhi/native/device_config.hpp": {
+      "sha256": "ee95d651aab1c32cb5714412a3f15322e1c521c540561984ffafe3480b1d8a6c",
+      "source": "azoth/lib/include/azoth/rhi/native/device_config.hpp"
+    },
+    "lib/include/azoth/rhi/native/metal_config.hpp": {
+      "sha256": "7593834a96f7bfde3195aa11296033bea7400736bdd03d991279cb6c0f93f58a",
+      "source": "azoth/lib/include/azoth/rhi/native/metal_config.hpp"
+    },
+    "lib/include/azoth/rhi/native/metal_native.hpp": {
+      "sha256": "086dd9bb2730ffdd52b39ef6f10e5ab8b1201435f378c4aa0da0902b100f9b12",
+      "source": "azoth/lib/include/azoth/rhi/native/metal_native.hpp"
+    },
+    "lib/include/azoth/rhi/native/native_access.hpp": {
+      "sha256": "24d11a9765927d0b40dda47e9032ff851f2c0a99de9e5c0158ea29323713a13e",
+      "source": "azoth/lib/include/azoth/rhi/native/native_access.hpp"
+    },
+    "lib/include/azoth/rhi/native/null_native.hpp": {
+      "sha256": "f92cd11906d9dd6d988b65af3a1e7b9b12c573319f60a027dc447d6a92598a23",
+      "source": "azoth/lib/include/azoth/rhi/native/null_native.hpp"
+    },
+    "lib/include/azoth/rhi/native/surface_payloads.hpp": {
+      "sha256": "2c97835c567dbead93c8bd2a82c4b3844acd425a57b40a5c3daad468343a89e9",
+      "source": "azoth/lib/include/azoth/rhi/native/surface_payloads.hpp"
+    },
+    "lib/include/azoth/rhi/native/vulkan_config.hpp": {
+      "sha256": "cf39587e7abc7bf5b2ddf8682ed3640c6b94f4005d5eb9fafbcf7bd9770a238f",
+      "source": "azoth/lib/include/azoth/rhi/native/vulkan_config.hpp"
+    },
+    "lib/include/azoth/rhi/native/vulkan_native.hpp": {
+      "sha256": "c37429596023427fdee4f6e038722893b8c04ff94d127bcab10726b95df6b400",
+      "source": "azoth/lib/include/azoth/rhi/native/vulkan_native.hpp"
+    },
+    "lib/include/azoth/rhi/ownership/raii.hpp": {
+      "sha256": "ca7f866100d4f533d7adc64e1d69b885ccb0725832576f55f3684401c135711b",
+      "source": "azoth/lib/include/azoth/rhi/ownership/raii.hpp"
+    },
+    "lib/include/azoth/rhi/ownership/unique.hpp": {
+      "sha256": "9c3e35afa21982e44a730621651a5eac85e0e82d5407d28a8139d03ab5e9231f",
+      "source": "azoth/lib/include/azoth/rhi/ownership/unique.hpp"
+    },
+    "lib/include/azoth/rhi/present/swapchain.hpp": {
+      "sha256": "2d769814590fe43cc642974be288d56867afb845e5c3e5f9f31d643564f7c2d0",
+      "source": "azoth/lib/include/azoth/rhi/present/swapchain.hpp"
+    },
+    "lib/include/azoth/rhi/resources/binding_abi.hpp": {
+      "sha256": "03f8c0ab9957adb9658bf820b2ae89e6e02b40799af51c8266d87f922900fc47",
+      "source": "azoth/lib/include/azoth/rhi/resources/binding_abi.hpp"
+    },
+    "lib/include/azoth/rhi/resources/descriptors.hpp": {
+      "sha256": "9ef60318e78869abf976bd576894335495dd2b5b9dd477b5e3f82d04b994ffbd",
+      "source": "azoth/lib/include/azoth/rhi/resources/descriptors.hpp"
+    },
+    "lib/include/azoth/rhi/resources/native_slot.hpp": {
+      "sha256": "d481942bf263124f64bc9b8a87a0c58fb380b6567c24421fc3ba4c18e6301b01",
+      "source": "azoth/lib/include/azoth/rhi/resources/native_slot.hpp"
+    },
+    "lib/include/azoth/rhi/resources/pipeline.hpp": {
+      "sha256": "a628d40fdcc31c96421f1537e98803dcfab2b65c748d0c36efc0dde16ed1c8fa",
+      "source": "azoth/lib/include/azoth/rhi/resources/pipeline.hpp"
+    },
+    "lib/include/azoth/rhi/resources/query.hpp": {
+      "sha256": "ce39b52ac3457d1daecac7b05f31aaae80c2127d73281363773b3865427f5ff8",
+      "source": "azoth/lib/include/azoth/rhi/resources/query.hpp"
+    },
+    "lib/include/azoth/rhi/resources/resources.hpp": {
+      "sha256": "98563cfc875ad9426b35dc613b9daf7610c09a703183780120c33e838a84e46d",
+      "source": "azoth/lib/include/azoth/rhi/resources/resources.hpp"
+    },
+    "lib/include/azoth/rhi/resources/texture_view.hpp": {
+      "sha256": "e42fadaa9aa2b47c8935111b20d3aeb2e93a3cfa081fb3a3b7e2dc187bc86aee",
+      "source": "azoth/lib/include/azoth/rhi/resources/texture_view.hpp"
+    },
+    "lib/include/azoth/rhi/rhi.hpp": {
+      "sha256": "2d951cd67438b43b55daad88a5ef49921edf829dab8e7b4f4b52ecfe9835e914",
+      "source": "azoth/lib/include/azoth/rhi/rhi.hpp"
+    },
+    "lib/include/azoth/rhi/utils/resampler.hpp": {
+      "sha256": "85d15bcecd9ee36c021871537ed7d5faf64c0ce730d0fd2f720eb396616bb27d",
+      "source": "azoth/lib/include/azoth/rhi/utils/resampler.hpp"
+    },
+    "lib/include/azoth/rhi/validation/registry.hpp": {
+      "sha256": "bc67b794f9080f3d87d68ca6dfae7a9a3cf4fb877a6e859d3b607b70f7d19df3",
+      "source": "azoth/lib/include/azoth/rhi/validation/registry.hpp"
+    },
+    "lib/pins/benchmark.cmake": {
+      "sha256": "c39686071ca98966865af51f2da972c46b4629ffcb7645731fc5fd93f263607b",
+      "source": "azoth/lib/pins/benchmark.cmake"
+    },
+    "lib/pins/googletest.cmake": {
+      "sha256": "03ed412348b8d000846a910ec99d23e651bffe0a91d50a684144b60455ac621a",
+      "source": "azoth/lib/pins/googletest.cmake"
+    },
+    "lib/pins/pinned_version.cmake": {
+      "sha256": "215890080cecd6421dbfbf4e868286ead9dab3f0712c366ff295df617fa046ea",
+      "source": "azoth/lib/pins/pinned_version.cmake"
+    },
+    "lib/src/rhi/__backends/d3d12/adoption.cpp": {
+      "sha256": "3390094d181120e9305a8269c0c97b5cc2731a3232595465d7f51d65852c72d3",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/adoption.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/backend.cpp": {
+      "sha256": "fd9fbc77972f3a4f1a0c0d813da8a590fc833289e0c65875806c1f686948082b",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/backend.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/barrier_tables.hpp": {
+      "sha256": "fa93b4cd7f804077a0c67481196e0c1205c9d325865cfb94a02cea9b9803d156",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/barrier_tables.hpp"
+    },
+    "lib/src/rhi/__backends/d3d12/barriers.cpp": {
+      "sha256": "b7c5880b65852f584c9e18ea195a72714d7b54988cc0213cf7a288111c8783d5",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/barriers.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/blit.cpp": {
+      "sha256": "6b33d5a41d23d90b0189ae17cd123bf6e1c60457e4d3044ae494af7ac38bab1e",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/blit.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/buffer.cpp": {
+      "sha256": "fee2e73de563ed52eda06fadc8a0078df2adbb16b26e384b17414232350bd313",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/buffer.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/common.cpp": {
+      "sha256": "3839a71c6c0655e8e9028b59abd816a54e04309b8fad45b6362c87e124e53823",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/common.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/copy.cpp": {
+      "sha256": "829c5bed2de240d05eaa695dcabbef701daeaab8a5d12b385c3749b9ea80f322",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/copy.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/d3d12ma.cmake": {
+      "sha256": "91eed0f5b84ca72303ef88eddcb9e06f20df28de52af58024c56c98014536e9b",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/d3d12ma.cmake"
+    },
+    "lib/src/rhi/__backends/d3d12/descriptors.cpp": {
+      "sha256": "1fdbff29afef9a3ea588ddd8722967ed83ff39cf04bb96f3f03591021881ff70",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/descriptors.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/device.cpp": {
+      "sha256": "2ada0e4638cea36b047c9b881af6af77ca6ca3f09431b7307c4de9bacb70be4e",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/device.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/external.cpp": {
+      "sha256": "4613a035dc4f11a185c59b06d845d95a97fe7713b56b69d5a866feb5132a52b2",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/external.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/internal.hpp": {
+      "sha256": "347b5463919be8bcc268943bf25fc74a9e84ef562ece29dba31138f42f3cf2cc",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/internal.hpp"
+    },
+    "lib/src/rhi/__backends/d3d12/layout.cpp": {
+      "sha256": "ff4267439ef05c5eb035ca1cbdd5de1f1c4109e1e026f2f85d840eb3eb40ae88",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/layout.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/memory.cpp": {
+      "sha256": "bcd550f23b04e290873f4f2133c5c292aec4c8715ef4de9b8aa957a0a9698149",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/memory.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/pipeline.cpp": {
+      "sha256": "12d7a4062ca790c83614f140089da3738bc7087bbfb41b9d732ae53d29fc446c",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/pipeline.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/query.cpp": {
+      "sha256": "78fd52c4dfb323f31c185aa6fa3f339ee909bc46309167eacd9d2614af55a8a1",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/query.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/queue.cpp": {
+      "sha256": "37773a7a13b7db12afd0841a6f683361612a6500ffea979cdb399d4964e02b77",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/queue.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/render.cpp": {
+      "sha256": "ab6296c81c06496dcdc4151376f31757f53f09aecc378ed69ec33e21a69bf166",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/render.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/sampler_heap.cpp": {
+      "sha256": "3d1ef8242ec721a57cc2f01c8158cef5cfc86fddd4bf21e5135e6ee7f3d3d1d8",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/sampler_heap.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/swapchain.cpp": {
+      "sha256": "1f850589e63a95fcaad4a8d1f7fe9073d7c3cbbb6c137b7071e6a76f9c7af90c",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/swapchain.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/sync.cpp": {
+      "sha256": "3581a175f31cb0e1422fb8dd68c15eedb92c9e3fe52d8ff031f32348528de5f5",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/sync.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/tables.cpp": {
+      "sha256": "3e0be0e4176bd36747d546a46006c1a264e798317d5bad84593ee1d4b97fa836",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/tables.cpp"
+    },
+    "lib/src/rhi/__backends/d3d12/texture.cpp": {
+      "sha256": "aa010a488e3665ae12adae909de0ce5e5c319d5d9609e184a1d6b9759aab4b7c",
+      "source": "azoth/lib/src/rhi/__backends/d3d12/texture.cpp"
+    },
+    "lib/src/rhi/__backends/metal/adoption.cpp": {
+      "sha256": "4ffe051b15d494d96e46002f8eb1ac8698fd28bcef2e9c4e42cd367112aa9858",
+      "source": "azoth/lib/src/rhi/__backends/metal/adoption.cpp"
+    },
+    "lib/src/rhi/__backends/metal/backend.cpp": {
+      "sha256": "fb3b1eb387899a7f64092d404f5a3339ed29929b2348216750e6a7d5e5944528",
+      "source": "azoth/lib/src/rhi/__backends/metal/backend.cpp"
+    },
+    "lib/src/rhi/__backends/metal/buffer_texture.cpp": {
+      "sha256": "2150cca50985345bb5a70d39d1a02c7826012c31d58dc6931374135565352942",
+      "source": "azoth/lib/src/rhi/__backends/metal/buffer_texture.cpp"
+    },
+    "lib/src/rhi/__backends/metal/commands.cpp": {
+      "sha256": "45bbf2745f6e5d31cd76150d7ba40eefb3f6d0895a8d84d92f652dc09b5702bd",
+      "source": "azoth/lib/src/rhi/__backends/metal/commands.cpp"
+    },
+    "lib/src/rhi/__backends/metal/common.cpp": {
+      "sha256": "e35358ae78946f830c48d463519dc9ea9ceae509e5c5690bfff78182a68d845b",
+      "source": "azoth/lib/src/rhi/__backends/metal/common.cpp"
+    },
+    "lib/src/rhi/__backends/metal/descriptors.cpp": {
+      "sha256": "471c107fc1779d1230c7d2e9d9f0e7caeb8d6731f6f90b3200694253be0eaced",
+      "source": "azoth/lib/src/rhi/__backends/metal/descriptors.cpp"
+    },
+    "lib/src/rhi/__backends/metal/device.cpp": {
+      "sha256": "be0ff38deafe7705de0ec7ffe72a3f476ae4e808697f3bf9bba575ecf3fd6029",
+      "source": "azoth/lib/src/rhi/__backends/metal/device.cpp"
+    },
+    "lib/src/rhi/__backends/metal/external.cpp": {
+      "sha256": "7390e7c93cb5cd60eeed50da67a385f02a6b3fefc4cf6b24e127e20941b8f2dc",
+      "source": "azoth/lib/src/rhi/__backends/metal/external.cpp"
+    },
+    "lib/src/rhi/__backends/metal/formats.cpp": {
+      "sha256": "f3f902f874f2b318927d592f262a6a9b160b9ca487d0808b512fffabdb2a2126",
+      "source": "azoth/lib/src/rhi/__backends/metal/formats.cpp"
+    },
+    "lib/src/rhi/__backends/metal/heap.cpp": {
+      "sha256": "19cee6a82e531ef5b3d22811ef1dd64a3575d6b2c08116e6b39e1c0644cd43f7",
+      "source": "azoth/lib/src/rhi/__backends/metal/heap.cpp"
+    },
+    "lib/src/rhi/__backends/metal/instance.cpp": {
+      "sha256": "26fa251e5e48657134d820f09e26763dffb80b02d6b47e12b1c2078910aabd6e",
+      "source": "azoth/lib/src/rhi/__backends/metal/instance.cpp"
+    },
+    "lib/src/rhi/__backends/metal/internal.hpp": {
+      "sha256": "155b099b99363162ab966c555312a379ab0c66bc573cfff43c37063cc865ae1d",
+      "source": "azoth/lib/src/rhi/__backends/metal/internal.hpp"
+    },
+    "lib/src/rhi/__backends/metal/pipeline.cpp": {
+      "sha256": "c69ddcf8fc5d8e29a7621a120eb335a8ccb48d7d75db5c404a17e957c83d1e05",
+      "source": "azoth/lib/src/rhi/__backends/metal/pipeline.cpp"
+    },
+    "lib/src/rhi/__backends/metal/query.cpp": {
+      "sha256": "39635910ba9ef1f62511d5a7e0a82e0135ff389abc430090ef6351b522bc7070",
+      "source": "azoth/lib/src/rhi/__backends/metal/query.cpp"
+    },
+    "lib/src/rhi/__backends/metal/queue.cpp": {
+      "sha256": "52eea9426d96d9c77006e8f7238d84ea098c12726a454b1ddd18a8e04f271ccd",
+      "source": "azoth/lib/src/rhi/__backends/metal/queue.cpp"
+    },
+    "lib/src/rhi/__backends/metal/render.cpp": {
+      "sha256": "293d70dd5a2f64e4d3d171b8c52229022bc8509a31b84f703ca0d90f0abefeb2",
+      "source": "azoth/lib/src/rhi/__backends/metal/render.cpp"
+    },
+    "lib/src/rhi/__backends/metal/swapchain.cpp": {
+      "sha256": "496d73051d728279166234f78cee426e9d78dcf37817db3dc644c3f9f77bb863",
+      "source": "azoth/lib/src/rhi/__backends/metal/swapchain.cpp"
+    },
+    "lib/src/rhi/__backends/metal/sync.cpp": {
+      "sha256": "2057ddee70caf58c146c532a9911cdf77116f79a7d314d885c10b17cb6b70baf",
+      "source": "azoth/lib/src/rhi/__backends/metal/sync.cpp"
+    },
+    "lib/src/rhi/__backends/metal/tables.cpp": {
+      "sha256": "83583b5fab065f65ddf3fb857fa0b22a59579835bd56cabd4ebe2c8b1a6d2f7f",
+      "source": "azoth/lib/src/rhi/__backends/metal/tables.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/adoption.cpp": {
+      "sha256": "6e3afe12ea93aa9447bc9974d10812797b7ba185d0ed549ba7397bac397f5b62",
+      "source": "azoth/lib/src/rhi/__backends/metal4/adoption.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/backend.cpp": {
+      "sha256": "7d7fde88c6f900270b718e3bcebef33f333e42a0fb299a43c6cf2ebd87bc53b8",
+      "source": "azoth/lib/src/rhi/__backends/metal4/backend.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/buffer_texture.cpp": {
+      "sha256": "05c34be49e30b4783f790f7116c35aca107474a18b9e2d0388096200b07c8ca7",
+      "source": "azoth/lib/src/rhi/__backends/metal4/buffer_texture.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/commands.cpp": {
+      "sha256": "6870f716b62f76b1ed23eb722ecd184a104bf6439921a6c941466261647c2d46",
+      "source": "azoth/lib/src/rhi/__backends/metal4/commands.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/common.cpp": {
+      "sha256": "65002e96f8889a3e08e11837dc26ac5fb0e5a4ea384e904b4b5a45cb9794d7db",
+      "source": "azoth/lib/src/rhi/__backends/metal4/common.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/descriptors.cpp": {
+      "sha256": "9b8da95f3ddfd7c4c9ecc4542431828bd5aeb0673a6ad0a9bd8a20ee7478d625",
+      "source": "azoth/lib/src/rhi/__backends/metal4/descriptors.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/device.cpp": {
+      "sha256": "4d297d8ad68ed0e473dff71930e63877b985137396e1e901c2c53419bb69508e",
+      "source": "azoth/lib/src/rhi/__backends/metal4/device.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/external.cpp": {
+      "sha256": "8a8c7b80aa19264423fe66cd6c4f6c35fb351b20bbeef2f6a1f89846b5461fac",
+      "source": "azoth/lib/src/rhi/__backends/metal4/external.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/formats.cpp": {
+      "sha256": "77031227d2c30b3d063289f69dda7b8a999120ce66a3966bb847fe49de93a6ab",
+      "source": "azoth/lib/src/rhi/__backends/metal4/formats.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/heap.cpp": {
+      "sha256": "960ef302f5aad197c45ebc507ef7edccd95922291c4b0c393e4213cf18125c53",
+      "source": "azoth/lib/src/rhi/__backends/metal4/heap.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/instance.cpp": {
+      "sha256": "a6d2820bd0ed55ca3a0fd151b0295b292f4779bf949be7e18778a5133ced981b",
+      "source": "azoth/lib/src/rhi/__backends/metal4/instance.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/internal.hpp": {
+      "sha256": "73a5eee42e8293cf01df3d88cc4aee27958be281f6e097a3077540a0db57df97",
+      "source": "azoth/lib/src/rhi/__backends/metal4/internal.hpp"
+    },
+    "lib/src/rhi/__backends/metal4/pipeline.cpp": {
+      "sha256": "3f8459cc357539ad0061b1dd9fcac1f7984122a7d8dcf2db240757435b6c458d",
+      "source": "azoth/lib/src/rhi/__backends/metal4/pipeline.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/query.cpp": {
+      "sha256": "6e8ecd3fb495993a01567522f6f16df794b559d51d068e5ed933400bf45caa0e",
+      "source": "azoth/lib/src/rhi/__backends/metal4/query.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/queue.cpp": {
+      "sha256": "d05d346cb70f7aeda9d536a90ba2feafd32a6b6112e97b07b331f227d9ede4db",
+      "source": "azoth/lib/src/rhi/__backends/metal4/queue.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/render.cpp": {
+      "sha256": "6d1ad0515ee3b052c9b4f728ccb45ef99953ac9650bd65733145999ea84fa823",
+      "source": "azoth/lib/src/rhi/__backends/metal4/render.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/swapchain.cpp": {
+      "sha256": "a9c94d0d1deb09f42d9fd5bdff1db6b6c9f4c24b6a3386b0caee68ff756122bc",
+      "source": "azoth/lib/src/rhi/__backends/metal4/swapchain.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/sync.cpp": {
+      "sha256": "0b362d9274d29049ff29061ecd6ca3240d12348ed5a16a2a0960163eb462bb71",
+      "source": "azoth/lib/src/rhi/__backends/metal4/sync.cpp"
+    },
+    "lib/src/rhi/__backends/metal4/tables.cpp": {
+      "sha256": "38ab34f272dfcc71a1f18a896682b44af723a63266154aed8ff21d6326587a3b",
+      "source": "azoth/lib/src/rhi/__backends/metal4/tables.cpp"
+    },
+    "lib/src/rhi/__backends/metal_common/conversions.cpp": {
+      "sha256": "d6853d33c7d961c4b90fa4afd03021dea42784d3f07dcf8197a6fc807b4cb98c",
+      "source": "azoth/lib/src/rhi/__backends/metal_common/conversions.cpp"
+    },
+    "lib/src/rhi/__backends/metal_common/conversions.hpp": {
+      "sha256": "0a409d7586860060322b15c6b92761645a95c44106bfd339c2a7a8367ec37e99",
+      "source": "azoth/lib/src/rhi/__backends/metal_common/conversions.hpp"
+    },
+    "lib/src/rhi/__backends/metal_common/metal_cpp.cmake": {
+      "sha256": "fe0b649564a75d665259d6697506fbaad90ca03f9cb012d6f2d0b07c5097f638",
+      "source": "azoth/lib/src/rhi/__backends/metal_common/metal_cpp.cmake"
+    },
+    "lib/src/rhi/__backends/metal_common/metal_cpp_impl.cpp": {
+      "sha256": "966b99435e5a9403769003deacbbb9b4e8dc4c324706f0b43274104abc6db580",
+      "source": "azoth/lib/src/rhi/__backends/metal_common/metal_cpp_impl.cpp"
+    },
+    "lib/src/rhi/__backends/metal_common/retire.hpp": {
+      "sha256": "97c497d6ed5bbf1eac93fdda50e11173ef54df518c937350ed3bf2ba7d2a0214",
+      "source": "azoth/lib/src/rhi/__backends/metal_common/retire.hpp"
+    },
+    "lib/src/rhi/__backends/null/backend.cpp": {
+      "sha256": "d74cea1b002e3f0ace5f56ae14b757b6a0af46c9504f5516d468542abb6280e9",
+      "source": "azoth/lib/src/rhi/__backends/null/backend.cpp"
+    },
+    "lib/src/rhi/__backends/null/internal.hpp": {
+      "sha256": "6bb4e25508f6565a9e9599243e7ba0fafb1936a96f6f71bda92ecb87683661a2",
+      "source": "azoth/lib/src/rhi/__backends/null/internal.hpp"
+    },
+    "lib/src/rhi/__backends/registration.hpp": {
+      "sha256": "f1fc0958268f349f44b4dc11a18c313f98520424f0315da5e924003ce663e945",
+      "source": "azoth/lib/src/rhi/__backends/registration.hpp"
+    },
+    "lib/src/rhi/__backends/vulkan/adoption.cpp": {
+      "sha256": "8adf26065ee890c30551a0aa9b4d09a36841202cf5340fe7a8bf44fc4b02dea5",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/adoption.cpp"
+    },
+    "lib/src/rhi/__backends/vulkan/backend.cpp": {
+      "sha256": "3c35131855642c9e5e8280ebb26343b0e717352caff61c52004a757ee0e97dfd",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/backend.cpp"
+    },
+    "lib/src/rhi/__backends/vulkan/barrier_tables.hpp": {
+      "sha256": "03a7b2eee607c6dfb541c525dd8736eed8034d3928cd46f7979117f774843016",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/barrier_tables.hpp"
+    },
+    "lib/src/rhi/__backends/vulkan/commands.cpp": {
+      "sha256": "e04baf72a243565e18e5699db8ad5e8b02b36650c3ef309ae70b9a939def9c29",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/commands.cpp"
+    },
+    "lib/src/rhi/__backends/vulkan/conversions.cpp": {
+      "sha256": "98dba48598a3740edf5fbc50f1e6f12b8b81545e75222e55effa5ecc89fe11bf",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/conversions.cpp"
+    },
+    "lib/src/rhi/__backends/vulkan/descriptors.cpp": {
+      "sha256": "69742e0e5f88b4a64d97618c292ceeb8aed7f7aa47d3e07b0f477d38d26bc1c4",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/descriptors.cpp"
+    },
+    "lib/src/rhi/__backends/vulkan/destroy.cpp": {
+      "sha256": "89efdb83d5afe861c4bc60a7d0119c02af1fda7980fd20e2a12baa1f46166d8f",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/destroy.cpp"
+    },
+    "lib/src/rhi/__backends/vulkan/enumeration.hpp": {
+      "sha256": "99abae6b318a9e1221266c43801bdb94e0a77e9123f2e8dfcedabe4f5bf2da7c",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/enumeration.hpp"
+    },
+    "lib/src/rhi/__backends/vulkan/external.cpp": {
+      "sha256": "e18b87d4a24603a256dcb1f87d49f1c6282010ffab2276acea93d0651d6d7312",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/external.cpp"
+    },
+    "lib/src/rhi/__backends/vulkan/instance.cpp": {
+      "sha256": "0987b09ae41c40d539efdb50d9ba4f06ccd0aba28da70dd2d4fe70c673b3090a",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/instance.cpp"
+    },
+    "lib/src/rhi/__backends/vulkan/internal.hpp": {
+      "sha256": "cf58bbdbe1ebad8d7691f4b0d7cbd56006bdb4bf176b6992a9235d9b1ad736b9",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/internal.hpp"
+    },
+    "lib/src/rhi/__backends/vulkan/layouts.hpp": {
+      "sha256": "217aba0291e7c61360029eac1088e608362b5ccc9b36c167357477c97a8d0d21",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/layouts.hpp"
+    },
+    "lib/src/rhi/__backends/vulkan/queue.cpp": {
+      "sha256": "042d21ea37f267ab4d1764e247994c206812aa4de9ba5c2bfc99ab019a7dca9e",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/queue.cpp"
+    },
+    "lib/src/rhi/__backends/vulkan/swapchain.cpp": {
+      "sha256": "99def2e327d0ea3161f225d927efb84f14cfb81f3ed77ee7f6216dc7763508aa",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/swapchain.cpp"
+    },
+    "lib/src/rhi/__backends/vulkan/swapchain_bundle.cpp": {
+      "sha256": "23512188fa7a328dbac4c5195e66d25e656b1e0d5ab691006df5079c3048937b",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/swapchain_bundle.cpp"
+    },
+    "lib/src/rhi/__backends/vulkan/swapchain_bundle.hpp": {
+      "sha256": "d39cf8802d24ae1d961cba6aa668b2a98b797f74384cb13f8e584b7bcfbe70ec",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/swapchain_bundle.hpp"
+    },
+    "lib/src/rhi/__backends/vulkan/tables.cpp": {
+      "sha256": "259a6dd5ecc41f3bbf661064fadc855bf92ac56a6ea4e49ffcf0651ea5f259ff",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/tables.cpp"
+    },
+    "lib/src/rhi/__backends/vulkan/vk_dynamic.cmake": {
+      "sha256": "6d5b6b9da9c35c9d0fc5caffc2981bd0fcc0a82b9e520bd6256a677f571b6e0e",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/vk_dynamic.cmake"
+    },
+    "lib/src/rhi/__backends/vulkan/vma.cmake": {
+      "sha256": "cc9e4a32c64126021a1fd7a332bc33ea38ba52079196a65bc039d22e13f30d4e",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/vma.cmake"
+    },
+    "lib/src/rhi/__backends/vulkan/vma_impl.cpp": {
+      "sha256": "80dc39f7c9eb22480ee0488ff80dde5f5fc075498f21fed1ec0846ba5568891b",
+      "source": "azoth/lib/src/rhi/__backends/vulkan/vma_impl.cpp"
+    },
+    "lib/src/rhi/__detail/clip_space.cpp": {
+      "sha256": "538e43daf3f0f2720870da9d07518fae8f141db82712ec1a0c24130bf9f78f69",
+      "source": "azoth/lib/src/rhi/__detail/clip_space.cpp"
+    },
+    "lib/src/rhi/__detail/driver_version.hpp": {
+      "sha256": "180bbdde87cde11b87aee5ae2337423b7acf7b698d7751733f7dfe1dd7fb9622",
+      "source": "azoth/lib/src/rhi/__detail/driver_version.hpp"
+    },
+    "lib/src/rhi/backend/__detail/table_validation.cpp": {
+      "sha256": "b9b82281f8a5c951e6e5cec75b282d28f4d5015346aef8accbb48885d6b6e17c",
+      "source": "azoth/lib/src/rhi/backend/__detail/table_validation.cpp"
+    },
+    "lib/src/rhi/backend/device_tag.cpp": {
+      "sha256": "8bcedfa58acffa769aa3d5f24980c9c68302a4acba1a8029ee4070980bdf9d9f",
+      "source": "azoth/lib/src/rhi/backend/device_tag.cpp"
+    },
+    "lib/src/rhi/builders/descriptor_builders.cpp": {
+      "sha256": "d56a6c9a36115667e1f351333275a83831d6823527d79d6d83f7b46f06e24c4d",
+      "source": "azoth/lib/src/rhi/builders/descriptor_builders.cpp"
+    },
+    "lib/src/rhi/builders/device_builder.cpp": {
+      "sha256": "3ffed40e3e49ba70b2983da80136ff9a61e5da6a27951dd2ea9f1a7ff3c396a0",
+      "source": "azoth/lib/src/rhi/builders/device_builder.cpp"
+    },
+    "lib/src/rhi/builders/pipeline_builders.cpp": {
+      "sha256": "2a3d3d308f6130ee8b3e5766d522dc1a8c6c968c8cb39a22e6ce4bf3366042ce",
+      "source": "azoth/lib/src/rhi/builders/pipeline_builders.cpp"
+    },
+    "lib/src/rhi/builders/query_builders.cpp": {
+      "sha256": "447a5594d9213a29c7dac2ff2583a5f8df0f731b0f0e908a2ea0a253280f02b8",
+      "source": "azoth/lib/src/rhi/builders/query_builders.cpp"
+    },
+    "lib/src/rhi/builders/render_builders.cpp": {
+      "sha256": "d20328786475a428714a80402e5cc121ec161f0e5aae621990bdb66aaa72a658",
+      "source": "azoth/lib/src/rhi/builders/render_builders.cpp"
+    },
+    "lib/src/rhi/builders/resource_builders.cpp": {
+      "sha256": "4dc270265b31eb5cee2c06422cdd79cf98d7d47ef3fb84c75487950f68ee971d",
+      "source": "azoth/lib/src/rhi/builders/resource_builders.cpp"
+    },
+    "lib/src/rhi/builders/swapchain_builders.cpp": {
+      "sha256": "5c8cd821d5020b12c7bcc0a4ac7656a73629220e4498d1d03b274ba490d1e330",
+      "source": "azoth/lib/src/rhi/builders/swapchain_builders.cpp"
+    },
+    "lib/src/rhi/builders/sync_builders.cpp": {
+      "sha256": "a026957d17682d56308ca0d0136c27aac55bfdf1544f0701247d6371733df56c",
+      "source": "azoth/lib/src/rhi/builders/sync_builders.cpp"
+    },
+    "lib/src/rhi/builders/texture_view_builders.cpp": {
+      "sha256": "811b4d9e03ff36db74673da05ad361eff958cfba987b20dcd2464e072e16a2f9",
+      "source": "azoth/lib/src/rhi/builders/texture_view_builders.cpp"
+    },
+    "lib/src/rhi/commands/frame_ring.cpp": {
+      "sha256": "b9cb91f04f1eadb2765dedcb5b1d2fd7ca73f97405e7d7374425c52c03bc955a",
+      "source": "azoth/lib/src/rhi/commands/frame_ring.cpp"
+    },
+    "lib/src/rhi/device/allocation_tracker.cpp": {
+      "sha256": "00f033a59ad19f8f5de7179b2bb479e7a72591fb86f15234311f2e0657624162",
+      "source": "azoth/lib/src/rhi/device/allocation_tracker.cpp"
+    },
+    "lib/src/rhi/device/facades.cpp": {
+      "sha256": "9ccdab5116b92ee94e933254cb3e82bf27407c126e0b4c86898646d64770c1a7",
+      "source": "azoth/lib/src/rhi/device/facades.cpp"
+    },
+    "lib/src/rhi/device/granted_features.hpp": {
+      "sha256": "c6d5cc21934e6d657ddd4506d21e64a12a3434c26027989da3d3bc7180f476de",
+      "source": "azoth/lib/src/rhi/device/granted_features.hpp"
+    },
+    "lib/src/rhi/device/selection.cpp": {
+      "sha256": "7ece0082b973089573a9127d298d88d73c80b4096ceffeed2670b3bc06d6f95a",
+      "source": "azoth/lib/src/rhi/device/selection.cpp"
+    },
+    "lib/src/rhi/host/allocator.cpp": {
+      "sha256": "55d7f1208d24e3a5630ba7c3a2fa16d7a433ed4adc06c128e729a03d510644d8",
+      "source": "azoth/lib/src/rhi/host/allocator.cpp"
+    },
+    "lib/src/rhi/host/presentation_backend.cpp": {
+      "sha256": "8294cd14944dc7e22fdffade8801db479c2b8df40db86ce78aeeb30f682ba879",
+      "source": "azoth/lib/src/rhi/host/presentation_backend.cpp"
+    },
+    "lib/src/rhi/host/presentation_vulkan.cpp": {
+      "sha256": "3e1c9cbb9dec8da3bcdbd2ef72be4dcae5ff0c08ff8467c86c1fe0c1b6d713ed",
+      "source": "azoth/lib/src/rhi/host/presentation_vulkan.cpp"
+    },
+    "lib/src/rhi/host/process_state.cpp": {
+      "sha256": "69d607ffab6dcf1b34d4a51f7f8d92db084eb4ee3602de223fe5ca0ed25ff0dd",
+      "source": "azoth/lib/src/rhi/host/process_state.cpp"
+    },
+    "lib/src/rhi/host/profiler.cpp": {
+      "sha256": "6f3bf828ee20c553fa233813cf7e14ca7de98d61b344eb3bee14c761b6d62845",
+      "source": "azoth/lib/src/rhi/host/profiler.cpp"
+    },
+    "lib/src/rhi/host/tracy.cmake": {
+      "sha256": "f11ec95c3bc1781faf34ede6470755967598d0737e51e38a128b68724b5e1bbe",
+      "source": "azoth/lib/src/rhi/host/tracy.cmake"
+    },
+    "lib/src/rhi/host/tracy_metal.hpp": {
+      "sha256": "01c02c6061e1e1477bf83a76e97f3738955c3f683200c1d81f3eb2054fd08dd3",
+      "source": "azoth/lib/src/rhi/host/tracy_metal.hpp"
+    },
+    "lib/src/rhi/host/tracy_metal.mm": {
+      "sha256": "4d1cb74bb1d0b95b1ff25b07713a534b3e26ffeb5fb6f72758eecd48107ea3c7",
+      "source": "azoth/lib/src/rhi/host/tracy_metal.mm"
+    },
+    "lib/src/rhi/host/tracy_metal4.mm": {
+      "sha256": "53ff98d4d601734aee7b3567b25ff01b98d866a0f883b85274a99af21860d745",
+      "source": "azoth/lib/src/rhi/host/tracy_metal4.mm"
+    },
+    "lib/src/rhi/host/tracy_profiler.cpp": {
+      "sha256": "3f422ca258aa172e7880495b18df5e87dd3bba3c46470b4f239ef667e53941bb",
+      "source": "azoth/lib/src/rhi/host/tracy_profiler.cpp"
+    },
+    "lib/src/rhi/host/winpix.cmake": {
+      "sha256": "c8a730dbe3d727c0fb66d69f14419c13786970459a8075afaf0a3c44ddc27299",
+      "source": "azoth/lib/src/rhi/host/winpix.cmake"
+    },
+    "lib/src/rhi/imgui/__shaders/imgui.glsl": {
+      "sha256": "5b186a2836ab97db6e0f3347450120d65b02e7b85ccbd94579684e4c2f31a786",
+      "source": "azoth/lib/src/rhi/imgui/__shaders/imgui.glsl"
+    },
+    "lib/src/rhi/imgui/__shaders/imgui.hlsl": {
+      "sha256": "3ffbf0dcc069af24950b6e11779564e6beab3484cfcf5265ba96f1818cb895b9",
+      "source": "azoth/lib/src/rhi/imgui/__shaders/imgui.hlsl"
+    },
+    "lib/src/rhi/imgui/__shaders/imgui.metal": {
+      "sha256": "341414423e3ad1bfd9334b1abfbd13df39c677e5b925f93d19e5da08ecfa64f0",
+      "source": "azoth/lib/src/rhi/imgui/__shaders/imgui.metal"
+    },
+    "lib/src/rhi/imgui/__shaders/imgui.slang": {
+      "sha256": "72e213ae2344743cd5c79963ad7c11813e31d1f68b4261ff1a099d117c2ed7f5",
+      "source": "azoth/lib/src/rhi/imgui/__shaders/imgui.slang"
+    },
+    "lib/src/rhi/imgui/imgui.cmake": {
+      "sha256": "de2f1eb48f860b27da0f8eaa7511ce69083b4e933e909c3c125cefdfaba161c2",
+      "source": "azoth/lib/src/rhi/imgui/imgui.cmake"
+    },
+    "lib/src/rhi/imgui/renderer.cpp": {
+      "sha256": "5d4b0c7ca989439acb5508fe0d23daf3c86ed9ad90eea3446784870d581ced88",
+      "source": "azoth/lib/src/rhi/imgui/renderer.cpp"
+    },
+    "lib/src/rhi/module/backend_module.cpp": {
+      "sha256": "7f1714f3bb64d354ca8201f1d51ba504ddba482c8bda28586d9a34f5b7c3567c",
+      "source": "azoth/lib/src/rhi/module/backend_module.cpp"
+    },
+    "lib/src/rhi/native/null_native.cpp": {
+      "sha256": "2960ad7ad37b8adaf61004880d9772ea18738339e2ce31f40caf92b3ad9da679",
+      "source": "azoth/lib/src/rhi/native/null_native.cpp"
+    },
+    "lib/src/rhi/ownership/raii.cpp": {
+      "sha256": "3966a5e2eb86245db41bd02145e87381fd2836939b9cafdb8c92f2d6c71b7f56",
+      "source": "azoth/lib/src/rhi/ownership/raii.cpp"
+    },
+    "lib/src/rhi/resources/binding_abi.cpp": {
+      "sha256": "0a3415f6cd75f919190173f548ab6b9f1807229d1b2893afe92822ad111ad2ce",
+      "source": "azoth/lib/src/rhi/resources/binding_abi.cpp"
+    },
+    "lib/src/rhi/slang.cmake": {
+      "sha256": "6cbf3f5fbe878177b888fa4118bef19411b32a644a04c2251b26983517b71750",
+      "source": "azoth/lib/src/rhi/slang.cmake"
+    },
+    "lib/src/rhi/utils/__shaders/resample.slang": {
+      "sha256": "f8efe1c973c995e901aaadea5074fba8f1cb135a865dcd59ab76b9a5602959f0",
+      "source": "azoth/lib/src/rhi/utils/__shaders/resample.slang"
+    },
+    "lib/src/rhi/utils/resampler.cpp": {
+      "sha256": "480c75e5c3e77d3ec4249f5cf3bbd5244ddce18a2f42acee0eec810bf2295560",
+      "source": "azoth/lib/src/rhi/utils/resampler.cpp"
+    },
+    "lib/src/rhi/validation/decorator.cpp": {
+      "sha256": "52a3daa558e564c4fc3cf42641b8114691ab3cc64e5305769634f218f44edf1d",
+      "source": "azoth/lib/src/rhi/validation/decorator.cpp"
+    },
+    "lib/src/rhi/validation/decorator.hpp": {
+      "sha256": "da6dd2bb594c8cbd086087f5fcef4aa205e27525fd4d8bf917a06f1cb4561f5a",
+      "source": "azoth/lib/src/rhi/validation/decorator.hpp"
+    },
+    "lib/src/rhi/validation/registry.cpp": {
+      "sha256": "c234bb5266c2d5c9ad3cdf32bdfdf21a6f241065c265aa8928db98b65899df7b",
+      "source": "azoth/lib/src/rhi/validation/registry.cpp"
+    },
+    "tests/.clang-tidy": {
+      "sha256": "ecad7148139056fba9e0a081b98b761a9092694712cbbc7d6dd92a1a0db60e79",
+      "source": "azoth/tests/rhi/.clang-tidy"
+    },
+    "tests/CMakeLists.txt": {
+      "sha256": "7deff61ad47a7ae11bbeb946df1b6167ba9d09051073fabd31fa00f8dcaf5617",
+      "source": "azoth/packages/libs/rhi/tests/CMakeLists.txt"
+    },
+    "tests/adoption/CMakeLists.txt": {
+      "sha256": "b152419070c0aa2730c05dd13157af687bffd7c6fae7ad53dd9ec5108b307750",
+      "source": "azoth/tests/rhi/adoption/CMakeLists.txt"
+    },
+    "tests/adoption/native/adoption_test.cpp": {
+      "sha256": "36829f5d65d527fdff4dc555b6e23dab69afa1ddbf6b168de31dbc2cbe2d8cc3",
+      "source": "azoth/tests/rhi/adoption/native/adoption_test.cpp"
+    },
+    "tests/adoption/native/export_surface_test.cpp": {
+      "sha256": "2508249b598dd927dc1c20db845587e7dae6f9a4a1b75f7397a288156917c10c",
+      "source": "azoth/tests/rhi/adoption/native/export_surface_test.cpp"
+    },
+    "tests/conformance/abi_layout_test.cpp": {
+      "sha256": "191a6382e35a097e9a1580a2e200a9f451a56fffd0bd0919ffb5a33409ea78ce",
+      "source": "azoth/tests/rhi/conformance/abi_layout_test.cpp"
+    },
+    "tests/conformance/alias_barrier_test.cpp": {
+      "sha256": "529c07dcbd769dcf43f563366453b0d9b4960600ed0f86fbdfa62c3462b4e49e",
+      "source": "azoth/tests/rhi/conformance/alias_barrier_test.cpp"
+    },
+    "tests/conformance/barrier_range_test.cpp": {
+      "sha256": "92d53892e3bea446f85fb1a781271ea168501c89235188a70a6f5535618d82d5",
+      "source": "azoth/tests/rhi/conformance/barrier_range_test.cpp"
+    },
+    "tests/conformance/barrier_state_test.cpp": {
+      "sha256": "407b98f35742fa902f572991ea34613db77e65bb2f927f2cd1fb5aea657622f7",
+      "source": "azoth/tests/rhi/conformance/barrier_state_test.cpp"
+    },
+    "tests/conformance/blendable_format_probe_test.cpp": {
+      "sha256": "fcfbe8ffaad59defa589ad95b50d2b2e06c3d939fec9d88109fecf4f998ec408",
+      "source": "azoth/tests/rhi/conformance/blendable_format_probe_test.cpp"
+    },
+    "tests/conformance/clear_usage_test.cpp": {
+      "sha256": "a325308b19c21235bfbcb193d28b38bb7d9891d9d000d97c8c75f33df3cd5b64",
+      "source": "azoth/tests/rhi/conformance/clear_usage_test.cpp"
+    },
+    "tests/conformance/command_handle_test.cpp": {
+      "sha256": "03d3b0fc36d2d073129adf52a83662f8c9108c8f89d3f0ed44268ad9ea7cfefb",
+      "source": "azoth/tests/rhi/conformance/command_handle_test.cpp"
+    },
+    "tests/conformance/copy_usage_test.cpp": {
+      "sha256": "11964eaf04c03405c9308e82a6754f68bbc4e13061830eeb3017efb4ec899241",
+      "source": "azoth/tests/rhi/conformance/copy_usage_test.cpp"
+    },
+    "tests/conformance/creation_handle_test.cpp": {
+      "sha256": "6fc5f9cc38a977a3c286da9e5b096da733229fea40bed426e5bc2d3a7a062858",
+      "source": "azoth/tests/rhi/conformance/creation_handle_test.cpp"
+    },
+    "tests/conformance/empty_transfer_test.cpp": {
+      "sha256": "490ec9948ae4648ac32ac07838b2061627d91e364233f76d237b4573a2bcbcc6",
+      "source": "azoth/tests/rhi/conformance/empty_transfer_test.cpp"
+    },
+    "tests/conformance/error_contract_test.cpp": {
+      "sha256": "c68d792f9da8926c0ffb673e9d008db68b332fd2cf1f03d8096dcf5ee674ea6f",
+      "source": "azoth/tests/rhi/conformance/error_contract_test.cpp"
+    },
+    "tests/conformance/generate_mips_test.cpp": {
+      "sha256": "abe3eb7bd2034d58f0485e9b475f6386151e1012c7f4ea6488241696cb9d989a",
+      "source": "azoth/tests/rhi/conformance/generate_mips_test.cpp"
+    },
+    "tests/conformance/interface_block_test.cpp": {
+      "sha256": "e5514658f798bbf92b69591fe1d0a9af377fdfce203fd2a3e0faab69e6a85162",
+      "source": "azoth/tests/rhi/conformance/interface_block_test.cpp"
+    },
+    "tests/conformance/layered_texture_test.cpp": {
+      "sha256": "a917e027b66d6ef642104e605d1830c78d49d3e3245d3d6bf3932cbe64e576f8",
+      "source": "azoth/tests/rhi/conformance/layered_texture_test.cpp"
+    },
+    "tests/conformance/minimal_backend_test.cpp": {
+      "sha256": "519b3fd18d04d2bb2abe29c01125bc7e6ac6d854a37cdacc302da8a44857b999",
+      "source": "azoth/tests/rhi/conformance/minimal_backend_test.cpp"
+    },
+    "tests/conformance/placed_texture_test.cpp": {
+      "sha256": "84b61bb7f5ab31745694eb69695b1269fd83d1d7dd18f474266b7e26b7ac46da",
+      "source": "azoth/tests/rhi/conformance/placed_texture_test.cpp"
+    },
+    "tests/conformance/query_pool_count_test.cpp": {
+      "sha256": "78808f251370357a8a491a02fd1749faac7a9e030a2d43de0ef672d97aa5e025",
+      "source": "azoth/tests/rhi/conformance/query_pool_count_test.cpp"
+    },
+    "tests/conformance/renderable_format_probe_test.cpp": {
+      "sha256": "9435786d75d4778b05019cb8747c3eda3c3ac1dc37601be6d1f08d4ca8278fbe",
+      "source": "azoth/tests/rhi/conformance/renderable_format_probe_test.cpp"
+    },
+    "tests/conformance/rendering_scope_test.cpp": {
+      "sha256": "624caa5b553b130c0f9e8be4ae87def78f0fa86d58965dfa66c5a293065f2a92",
+      "source": "azoth/tests/rhi/conformance/rendering_scope_test.cpp"
+    },
+    "tests/conformance/sampler_lod_bias_test.cpp": {
+      "sha256": "531f477c6030bb8d2eaf4142af21c06b2a37c81fae306247a1138bb6a7d97225",
+      "source": "azoth/tests/rhi/conformance/sampler_lod_bias_test.cpp"
+    },
+    "tests/conformance/shaders/generate_sampler_lod_bias_shaders.cmake": {
+      "sha256": "c0b0df3898a7d1887d3317f5b181983d58975be21ee4764a8b00b8f90c65814e",
+      "source": "azoth/tests/rhi/conformance/shaders/generate_sampler_lod_bias_shaders.cmake"
+    },
+    "tests/conformance/shaders/sampler_lod_bias.slang": {
+      "sha256": "52fec21e9e1de4107af1f2f010663cfab7e32b22a885283e02b61344743f211c",
+      "source": "azoth/tests/rhi/conformance/shaders/sampler_lod_bias.slang"
+    },
+    "tests/conformance/shaders/sampler_lod_bias_shaders.hpp": {
+      "sha256": "1809d7edff0cae8f411361d5c6e3a9286034c551bf231eec9c55e52172f26503",
+      "source": "azoth/tests/rhi/conformance/shaders/sampler_lod_bias_shaders.hpp"
+    },
+    "tests/conformance/timestamp_stage_test.cpp": {
+      "sha256": "041594ee6ce0717d3881c237e0ee827712d65df7a38561ee5bc03491b52aa690",
+      "source": "azoth/tests/rhi/conformance/timestamp_stage_test.cpp"
+    },
+    "tests/conformance/transfer_contract_test.cpp": {
+      "sha256": "0414407b5de6358de47fc739ce4cf5d509b5056d404b62e4165bae9d4844883c",
+      "source": "azoth/tests/rhi/conformance/transfer_contract_test.cpp"
+    },
+    "tests/conformance/transition_test.cpp": {
+      "sha256": "d495b4bc09d5b7222403466be7b0c2aed2d78351c1208f33b55cd90b409a4a4a",
+      "source": "azoth/tests/rhi/conformance/transition_test.cpp"
+    },
+    "tests/conformance/umbrella_header_test.cpp": {
+      "sha256": "5e555422e1ff4968917fb163d16c6d396fcd4f328c46348e7750def1b4700abd",
+      "source": "azoth/tests/rhi/conformance/umbrella_header_test.cpp"
+    },
+    "tests/consumer/CMakeLists.txt": {
+      "sha256": "bce9aeb28d2193b244a6aa16355b68d623ad394979f75962974b8a39412ebcda",
+      "source": "azoth/tests/rhi/consumer/CMakeLists.txt"
+    },
+    "tests/consumer/out_of_tree_backend.cpp": {
+      "sha256": "2f3dd587500407d9d1412940dcffc2eb6526544ee76510744f7de50f75ecf10a",
+      "source": "azoth/tests/rhi/consumer/out_of_tree_backend.cpp"
+    },
+    "tests/consumer/out_of_tree_module.cpp": {
+      "sha256": "4d26f8b155123c3921c4dfc77a542436cbeb627a1fad844d3792edd776019c6a",
+      "source": "azoth/tests/rhi/consumer/out_of_tree_module.cpp"
+    },
+    "tests/key_function_fixture/unnamed_probe.cpp": {
+      "sha256": "de0fb10c56cbb86ad7fe04d17076e81bdf5218c0bf67679c51a495af5acd027a",
+      "source": "azoth/packages/libs/rhi/tests/key_function_fixture/unnamed_probe.cpp"
+    },
+    "tests/key_function_probe.cpp": {
+      "sha256": "96650a6fef2c9816df20e010fa8f0ad9e72de9fc1304dfb455e5602215abbccc",
+      "source": "azoth/tests/rhi/key_function_probe.cpp"
+    },
+    "tests/main.cpp": {
+      "sha256": "c6d4fc2a0fd84a3dae92f580a464eddfb4538fc9af4f2ee9b349481aca3df5ce",
+      "source": "azoth/tests/rhi/main.cpp"
+    },
+    "tests/native_dispatch_tests.cpp": {
+      "sha256": "89b454cf91b3052956803a32b283ef11119ab0987748a8301d772744a4963751",
+      "source": "azoth/tests/rhi/native_dispatch_tests.cpp"
+    },
+    "tests/pinned_slangc.cmake": {
+      "sha256": "d4c53f773668affe9cd747023af8fc4745bcdae04a5d761853c2de9d7423f09e",
+      "source": "azoth/packages/libs/rhi/tests/pinned_slangc.cmake"
+    },
+    "tests/pinned_slangc_fixture/CMakeLists.txt": {
+      "sha256": "7b88617667a8325413c0d26b9b562bda5d693ab2378cc9849644821592545395",
+      "source": "azoth/packages/libs/rhi/tests/pinned_slangc_fixture/CMakeLists.txt"
+    },
+    "tests/rigorous/CMakeLists.txt": {
+      "sha256": "d257f178bbbff3e291c0de0bc0f1fe9233673290f2139f093746dcd33244b0f8",
+      "source": "azoth/tests/rhi/rigorous/CMakeLists.txt"
+    },
+    "tests/rigorous/campaign/backend_contract_test.cpp": {
+      "sha256": "f524411bf36bd79ec97e1c474846e1724bdfee52a504c45e700f93ae24253f11",
+      "source": "azoth/tests/rhi/rigorous/campaign/backend_contract_test.cpp"
+    },
+    "tests/rigorous/campaign/device_coexistence_test.cpp": {
+      "sha256": "c501cb0bb6dc87bf2a921108f1aeb4d32e9fdf2f63c326f43b1aabc378bdb8b9",
+      "source": "azoth/tests/rhi/rigorous/campaign/device_coexistence_test.cpp"
+    },
+    "tests/rigorous/stress/recycle_test.cpp": {
+      "sha256": "14e2fbc018f7bbc732e9762b1e01a353e84e921d55a0be90e1775a1b5bf7950f",
+      "source": "azoth/tests/rhi/rigorous/stress/recycle_test.cpp"
+    },
+    "tests/rigorous/validation/validation_mode_test.cpp": {
+      "sha256": "dcf1d4a232f10bebc63d3332674b8a6aafcbf0a5edebeb8a693a51758711c090",
+      "source": "azoth/tests/rhi/rigorous/validation/validation_mode_test.cpp"
+    },
+    "tests/shader_abi/CMakeLists.txt": {
+      "sha256": "2ee6add9911d58c54bec1ddf049e1bcc528c7ed1f73e7981d7ec725a963659c6",
+      "source": "azoth/tests/rhi/shader_abi/CMakeLists.txt"
+    },
+    "tests/shader_abi/abi_agreement_test.cpp": {
+      "sha256": "582f480dc2ac757b1efa8b4d9c155ad0dfcace99fd17706215b4e51736d19f88",
+      "source": "azoth/tests/rhi/shader_abi/abi_agreement_test.cpp"
+    },
+    "tests/standalone_main.cpp": {
+      "sha256": "d4d6914f494f9b258e69ae70679f5aa93ff9db33ebcc2def2926bff7133eff80",
+      "source": "azoth/tests/rhi/standalone_main.cpp"
+    },
+    "tests/support/backends/object_library_backend.cpp": {
+      "sha256": "9d83761d8b8584d1b1fe4974a39c32b80e472918132b001616c20cdeaae228d5",
+      "source": "azoth/tests/rhi/support/backends/object_library_backend.cpp"
+    },
+    "tests/support/backends/static_library_backend.cpp": {
+      "sha256": "eaf113ac846821152a42b7d2eedd6f651a3d37ae5b4c1bd8cff63730090a377b",
+      "source": "azoth/tests/rhi/support/backends/static_library_backend.cpp"
+    },
+    "tests/support/conformance/backend_contract.cpp": {
+      "sha256": "94774d53194d52ff7c083c2a1d63ca505c67cd5b6c879521b365540bad562f49",
+      "source": "azoth/tests/rhi/support/conformance/backend_contract.cpp"
+    },
+    "tests/support/conformance/backend_contract.hpp": {
+      "sha256": "072a67219ff2c1c4e32e3ac8845096986bb7ee155d4126d59db7c11a08073ab5",
+      "source": "azoth/tests/rhi/support/conformance/backend_contract.hpp"
+    },
+    "tests/support/conformance/block_contract.cpp": {
+      "sha256": "e85510b40de49690c02a93f343534dfd699894c6e439efb98ac15d7cd6e07064",
+      "source": "azoth/tests/rhi/support/conformance/block_contract.cpp"
+    },
+    "tests/support/conformance/block_contract.hpp": {
+      "sha256": "ee408b4623b8e8fb8d2e57e96593803aa1b5387115ddd302688163960151ff3a",
+      "source": "azoth/tests/rhi/support/conformance/block_contract.hpp"
+    },
+    "tests/support/conformance/matchers.hpp": {
+      "sha256": "748c071abe83700bf4204f13a673faa9eabeed41722027d66ee9d55ea85672bf",
+      "source": "azoth/tests/rhi/support/conformance/matchers.hpp"
+    },
+    "tests/support/conformance/overload_contract.cpp": {
+      "sha256": "015f6aa8c3ca1a0e76fd77f9bb399e3588a15a06dae2ccca0cd66ee010f01896",
+      "source": "azoth/tests/rhi/support/conformance/overload_contract.cpp"
+    },
+    "tests/support/conformance/overload_contract.hpp": {
+      "sha256": "a91d9e4012bd6eb75dae0a5c8cc024228143c6acde810d994ab5f1de761029f0",
+      "source": "azoth/tests/rhi/support/conformance/overload_contract.hpp"
+    },
+    "tests/support/conformance/recording.hpp": {
+      "sha256": "5ca228778c283803ef91837111aa11590b5be96f8b830f92204808e1bd538863",
+      "source": "azoth/tests/rhi/support/conformance/recording.hpp"
+    },
+    "tests/support/conformance/samples.hpp": {
+      "sha256": "7b415c80e70072728e863dfcf07d3e7d7e6037744fa0238ac10c6c05fa3b66d2",
+      "source": "azoth/tests/rhi/support/conformance/samples.hpp"
+    },
+    "tests/support/fixtures/minimal_backend.cpp": {
+      "sha256": "5f8140aa266dff65f7e63a90a66facf4929742d438c1902b9cfc5ae15f0ec3d4",
+      "source": "azoth/tests/rhi/support/fixtures/minimal_backend.cpp"
+    },
+    "tests/support/fixtures/minimal_backend.hpp": {
+      "sha256": "9b09da1a0909923acd78bbda33284beddfac7d12f0b0ec40f4e39ae9b57333e2",
+      "source": "azoth/tests/rhi/support/fixtures/minimal_backend.hpp"
+    },
+    "tests/support/harness/backends.cpp": {
+      "sha256": "1110dd2f334c12e58159840ac3946634ee8eda862b1c49bb4d7462e5799cc127",
+      "source": "azoth/tests/rhi/support/harness/backends.cpp"
+    },
+    "tests/support/harness/backends.hpp": {
+      "sha256": "19209bd23b6200fd597714c04888759e316f42c87233ea85b78feb9e722a92ca",
+      "source": "azoth/tests/rhi/support/harness/backends.hpp"
+    },
+    "tests/support/harness/environment.cpp": {
+      "sha256": "b579f33a8426f9d6124af8ba9dd9d8f7eac49a77d0f79f6e5e9af08f3e654fe6",
+      "source": "azoth/tests/rhi/support/harness/environment.cpp"
+    },
+    "tests/support/harness/environment.hpp": {
+      "sha256": "e5cf257c057bc67d1339b63b03c2163fd061cfeb2df88bc3e657efb17ab26539",
+      "source": "azoth/tests/rhi/support/harness/environment.hpp"
+    },
+    "tests/support/harness/local_devices.hpp": {
+      "sha256": "2b386035c6b78f0857df741abefd10fee024d8e7d61d74b81f3edb7383b0f1dd",
+      "source": "azoth/tests/rhi/support/harness/local_devices.hpp"
+    },
+    "tests/support/harness/native_zones.hpp": {
+      "sha256": "b856e4a7e3b93ed2f3528f2c4c0c61e5d5f2889f0fa8cabb874b21c5716feae0",
+      "source": "azoth/tests/rhi/support/harness/native_zones.hpp"
+    },
+    "tests/support/harness/selection.cpp": {
+      "sha256": "1a72875bf49eb7d4b5fa6c4e18618313459eda51ebddce6858d75831596293d3",
+      "source": "azoth/tests/rhi/support/harness/selection.cpp"
+    },
+    "tests/support/harness/spans.hpp": {
+      "sha256": "2ef84889219720081af0386abc2a5e0bb7163b5f9a4455f88cebb98dd442b59f",
+      "source": "azoth/tests/rhi/support/harness/spans.hpp"
+    },
+    "tests/support/harness/spies.hpp": {
+      "sha256": "56a4c915a60272ffd4870e24f13212120c0acf751ea66a8839f0802a12ecedd7",
+      "source": "azoth/tests/rhi/support/harness/spies.hpp"
+    },
+    "tests/support/modules/engine_linked_module.cpp": {
+      "sha256": "68794c869e99d850a9ba9912b6c1149007486a5942f97675f6a59f7ea8459f48",
+      "source": "azoth/tests/rhi/support/modules/engine_linked_module.cpp"
+    },
+    "tests/support/modules/fake_engine_state.cpp": {
+      "sha256": "68985d70f448191d5069b34a4800a21f4e04e6b6a51c3ed9909d35762b36e17d",
+      "source": "azoth/tests/rhi/support/modules/fake_engine_state.cpp"
+    },
+    "tests/support/modules/loadable_backend.cpp": {
+      "sha256": "4a97aa14e4dcb3c221adf49b77941eb70064ea30fbfdac58ac088a5c014f6e50",
+      "source": "azoth/tests/rhi/support/modules/loadable_backend.cpp"
+    },
+    "tests/support/modules/module_check_refusals.cmake": {
+      "sha256": "b1f82ae901c9e1648919e13a91e8badc906ef8f8103b0a9318b12ebdad530ba0",
+      "source": "azoth/tests/rhi/support/modules/module_check_refusals.cmake"
+    },
+    "tests/support/modules/unchecked_module.cpp": {
+      "sha256": "df9d6d1cdf4b5e5dbd7de4d335d3cd925a471b3b04346e3cad9cb6a54998de97",
+      "source": "azoth/tests/rhi/support/modules/unchecked_module.cpp"
+    },
+    "tests/system_prefix_fixture/CMakeLists.txt": {
+      "sha256": "834cfb044aaea5c44ffcf8fb5eff62b265b356d28ffb5656c91b0406974f9f6c",
+      "source": "azoth/packages/libs/rhi/tests/system_prefix_fixture/CMakeLists.txt"
+    },
+    "tests/system_prefix_fixture/child/CMakeLists.txt": {
+      "sha256": "38ed29edabec5b9758bf35e354700c66d24c93f268b1e0f39b495f183981a096",
+      "source": "azoth/packages/libs/rhi/tests/system_prefix_fixture/child/CMakeLists.txt"
+    },
+    "tests/tracy_consumer_fixture/CMakeLists.txt": {
+      "sha256": "675fd92e8c0421d987723bab3a95cb593e7b203894180f3dc1a724af03ba5397",
+      "source": "azoth/packages/libs/rhi/tests/tracy_consumer_fixture/CMakeLists.txt"
+    },
+    "tests/tracy_install_fixture/CMakeLists.txt": {
+      "sha256": "d5c28c97ac4d535c71835e7e07d638056cdfbe47b2d827f60752bad19369fc44",
+      "source": "azoth/packages/libs/rhi/tests/tracy_install_fixture/CMakeLists.txt"
+    },
+    "tests/tracy_lifetime.cpp": {
+      "sha256": "39d9b37cfd46af2b63d0db1d5114ba0b1aaa31be8d016f368132d1972793d47d",
+      "source": "azoth/tests/rhi/tracy_lifetime.cpp"
+    },
+    "tests/unit/CMakeLists.txt": {
+      "sha256": "402532b0dae05f27c157c95c565c1672a93df6af3fc0741fce31ed01efc5924d",
+      "source": "azoth/tests/rhi/unit/CMakeLists.txt"
+    },
+    "tests/unit/allocator/allocator_test.cpp": {
+      "sha256": "aded021d1d0a222d1e47181d28a65391a30c497df4159fb7c186a0438dc76093",
+      "source": "azoth/tests/rhi/unit/allocator/allocator_test.cpp"
+    },
+    "tests/unit/api/api_tags_test.cpp": {
+      "sha256": "09ac837e19dc58c957fa6e7d1093f5228ced0362429691a1dc6e2020ea793d69",
+      "source": "azoth/tests/rhi/unit/api/api_tags_test.cpp"
+    },
+    "tests/unit/api/binding_abi_test.cpp": {
+      "sha256": "4488ae1cd5bfa5a1b48a4a49c1831ae555a4be0484a32b6db9e433c5e8eb579b",
+      "source": "azoth/tests/rhi/unit/api/binding_abi_test.cpp"
+    },
+    "tests/unit/api/build_config_test.cpp": {
+      "sha256": "d8351e08baea793e13d5b773449227de03e87f5ffdcee3f183e693d6b84a11ce",
+      "source": "azoth/tests/rhi/unit/api/build_config_test.cpp"
+    },
+    "tests/unit/api/enums_test.cpp": {
+      "sha256": "65ad5ca2369b1b588827aa84e6c74e65a1934d057f811356e14a58dc93f8d201",
+      "source": "azoth/tests/rhi/unit/api/enums_test.cpp"
+    },
+    "tests/unit/api/result_test.cpp": {
+      "sha256": "c2be40c30da9bde3c3fd9825f4a0484efe9b079db976c5065473e2223dd1f0a2",
+      "source": "azoth/tests/rhi/unit/api/result_test.cpp"
+    },
+    "tests/unit/api/surface_source_test.cpp": {
+      "sha256": "5cd090d3275383cf0981d1f5cfcb82ec3a73041df74cdc0f33bf8631afb4923c",
+      "source": "azoth/tests/rhi/unit/api/surface_source_test.cpp"
+    },
+    "tests/unit/api/version_test.cpp": {
+      "sha256": "24f6d8dfb4c4e758b818f8ee613f5485516ef419b62f0b8dab29f44325dc1fa6",
+      "source": "azoth/tests/rhi/unit/api/version_test.cpp"
+    },
+    "tests/unit/builders/descriptor_builders_test.cpp": {
+      "sha256": "5abe7cafc0e8e14b76c20ea7ac5ee55208a14929ace6a06fe2abad9d8b58cc52",
+      "source": "azoth/tests/rhi/unit/builders/descriptor_builders_test.cpp"
+    },
+    "tests/unit/builders/device_builder_test.cpp": {
+      "sha256": "438df9aceac61cc04580c26b9e7a258f6c601da481c2019a57d98df33cdc5f5c",
+      "source": "azoth/tests/rhi/unit/builders/device_builder_test.cpp"
+    },
+    "tests/unit/builders/device_config_test.cpp": {
+      "sha256": "57c874c1be8376ac590bdbf11226414c6e5505af87a595eeba5a2da0ec88a20b",
+      "source": "azoth/tests/rhi/unit/builders/device_config_test.cpp"
+    },
+    "tests/unit/builders/pipeline_builders_test.cpp": {
+      "sha256": "ea01e00f621e9ade7f3e3d556f5d151fb437b350da3e5fd5f9c6b12347717458",
+      "source": "azoth/tests/rhi/unit/builders/pipeline_builders_test.cpp"
+    },
+    "tests/unit/builders/resource_builders_test.cpp": {
+      "sha256": "ee94f0f4e1c9b6f8ad53d0005adf7207245363691a79eed80bcd18592ef2e04f",
+      "source": "azoth/tests/rhi/unit/builders/resource_builders_test.cpp"
+    },
+    "tests/unit/builders/view_builders_test.cpp": {
+      "sha256": "29c115eea2400169bb55076156d924e9350833bc25291384f35744e8cd3834a2",
+      "source": "azoth/tests/rhi/unit/builders/view_builders_test.cpp"
+    },
+    "tests/unit/command/command_test.cpp": {
+      "sha256": "14d142fdc3b2e4586b7b0223bc22135b01cad91fba4d194323f6fdb2759587fa",
+      "source": "azoth/tests/rhi/unit/command/command_test.cpp"
+    },
+    "tests/unit/command/compute_state_test.cpp": {
+      "sha256": "e144d0123fef3d89bbe4cd13645a33aa3652908d35462a1cd978e5556965c806",
+      "source": "azoth/tests/rhi/unit/command/compute_state_test.cpp"
+    },
+    "tests/unit/command/frame_ring_test.cpp": {
+      "sha256": "4a06307b88bb6796c78b3fe4c21606f6bb2ab762c09da04e89f8438df72bc2fd",
+      "source": "azoth/tests/rhi/unit/command/frame_ring_test.cpp"
+    },
+    "tests/unit/command/query_test.cpp": {
+      "sha256": "1a798d239ed17c852b844988138f2c5cb163ae6d4885b5745fe240c7f433fe78",
+      "source": "azoth/tests/rhi/unit/command/query_test.cpp"
+    },
+    "tests/unit/command/retire_test.cpp": {
+      "sha256": "2768db5493ef0694d9eaf64f758561028e29348186f860c45f2a4769cde0f5cc",
+      "source": "azoth/tests/rhi/unit/command/retire_test.cpp"
+    },
+    "tests/unit/core/flags_test.cpp": {
+      "sha256": "b6f51b7ea2af6b6df68374952edbf75e1dd39c52b7e4e84f0b1e68653db41780",
+      "source": "azoth/tests/rhi/unit/core/flags_test.cpp"
+    },
+    "tests/unit/core/handle_test.cpp": {
+      "sha256": "82a1db7c1d1bba2d5532027b172ed7ed1e4e9688fdcdb6483a584b1ae66a675c",
+      "source": "azoth/tests/rhi/unit/core/handle_test.cpp"
+    },
+    "tests/unit/core/hash_test.cpp": {
+      "sha256": "c99804868f150eeaced0c6b9ddf0a850c4fa61f2519556cec6d4eeffc5c6ac49",
+      "source": "azoth/tests/rhi/unit/core/hash_test.cpp"
+    },
+    "tests/unit/descriptors/arena_concurrency_test.cpp": {
+      "sha256": "1b888fb5c245ee1f10878368a265c13a97349b31984e4b4cb7f3ca281a0e74cd",
+      "source": "azoth/tests/rhi/unit/descriptors/arena_concurrency_test.cpp"
+    },
+    "tests/unit/descriptors/descriptor_test.cpp": {
+      "sha256": "c189c028aa2fdab8bf3fca7f98bfefea3e5c8bfefe6179f093d3d948c1855b3e",
+      "source": "azoth/tests/rhi/unit/descriptors/descriptor_test.cpp"
+    },
+    "tests/unit/detail/format_info_test.cpp": {
+      "sha256": "f5fd6458aed627bb347eaee6933a3811b845b3eea7dcbaff1f1f9dcb6703bd3c",
+      "source": "azoth/tests/rhi/unit/detail/format_info_test.cpp"
+    },
+    "tests/unit/detail/object_pool_test.cpp": {
+      "sha256": "2e22273bbdd3e68133fe5b64512f59617ec555ae89a3d28cdc7ac6671fe2c1fe",
+      "source": "azoth/tests/rhi/unit/detail/object_pool_test.cpp"
+    },
+    "tests/unit/detail/slot_map_test.cpp": {
+      "sha256": "674eb57da52f76714b6c21fca459f591de542745804bc92b5104e1a6f9f20950",
+      "source": "azoth/tests/rhi/unit/detail/slot_map_test.cpp"
+    },
+    "tests/unit/detail/table_validation_test.cpp": {
+      "sha256": "dcdf0104a04432adcb0eb57c3a645361fe7283f24a8d94cb22985e206bd32123",
+      "source": "azoth/tests/rhi/unit/detail/table_validation_test.cpp"
+    },
+    "tests/unit/device/backend_selection_test.cpp": {
+      "sha256": "f35ad95487a53756c2ff39db58fd5d510019aa73e718ed0cc0fc28b06f6b3cd3",
+      "source": "azoth/tests/rhi/unit/device/backend_selection_test.cpp"
+    },
+    "tests/unit/device/deferred_release_test.cpp": {
+      "sha256": "3292c543ccd3fd3c1972e56782dda7d5572945faf0458a30cd84d392d4a1e391",
+      "source": "azoth/tests/rhi/unit/device/deferred_release_test.cpp"
+    },
+    "tests/unit/device/device_test.cpp": {
+      "sha256": "897d27fb458a028b858a5d1caee9999ac8f5ab60881007c0c894cf8507f83722",
+      "source": "azoth/tests/rhi/unit/device/device_test.cpp"
+    },
+    "tests/unit/device/error_routing_test.cpp": {
+      "sha256": "3524ac85a5e34c0e64cf18d73bfdfeefa65c56949f7e14ba04aa850fa4cdb9b4",
+      "source": "azoth/tests/rhi/unit/device/error_routing_test.cpp"
+    },
+    "tests/unit/device/external_sharing_test.cpp": {
+      "sha256": "820b7eb78baf896b175550f35bd86b72ce6672343f9f4b971a8d0764464a63b0",
+      "source": "azoth/tests/rhi/unit/device/external_sharing_test.cpp"
+    },
+    "tests/unit/device/external_test.cpp": {
+      "sha256": "b6991f7aa1e1e632710392db8780c2982c3da0fb5ce2b1429ac133309f2374e3",
+      "source": "azoth/tests/rhi/unit/device/external_test.cpp"
+    },
+    "tests/unit/device/granted_feature_test.cpp": {
+      "sha256": "b7371a01099504d158ae01bdfb04ff74c9b726dfd171c873b7468126ce697cb7",
+      "source": "azoth/tests/rhi/unit/device/granted_feature_test.cpp"
+    },
+    "tests/unit/device/module_loading_test.cpp": {
+      "sha256": "a7ebb835c570981955f585980a063600a3a6338a54f69b1983219eb20cc29163",
+      "source": "azoth/tests/rhi/unit/device/module_loading_test.cpp"
+    },
+    "tests/unit/device/published_block_test.cpp": {
+      "sha256": "763b177102d3a424904eb23a7c0388c5f33eccaa73f4bb1c9e480f7d64309994",
+      "source": "azoth/tests/rhi/unit/device/published_block_test.cpp"
+    },
+    "tests/unit/device/registry_test.cpp": {
+      "sha256": "cd1d03f1313fba42826879e296f89a8cad3d2eedb4e48b1e6334c6e50c1b88e4",
+      "source": "azoth/tests/rhi/unit/device/registry_test.cpp"
+    },
+    "tests/unit/device/self_registration_test.cpp": {
+      "sha256": "89b755b6ecdcb6f0d8c6ef07292b0878e4739ed3b46444e16e1fc8de8865495f",
+      "source": "azoth/tests/rhi/unit/device/self_registration_test.cpp"
+    },
+    "tests/unit/device/threading_mode_test.cpp": {
+      "sha256": "15300657b312d8be49a94b909f63f2b62475ec57c5847e1fa4d73b136df0adbe",
+      "source": "azoth/tests/rhi/unit/device/threading_mode_test.cpp"
+    },
+    "tests/unit/module/host_assert_module.cpp": {
+      "sha256": "9d0111a633fbbe10f59fd6c9728e0f9ab9141cf0b42d37067910aabaaef6d709",
+      "source": "azoth/tests/rhi/unit/module/host_assert_module.cpp"
+    },
+    "tests/unit/module/host_assert_test.cpp": {
+      "sha256": "9c6864473d931ecdae8553c7e55a164021f902ff29b18599d2c51a6baf9cd166",
+      "source": "azoth/tests/rhi/unit/module/host_assert_test.cpp"
+    },
+    "tests/unit/pipeline/pipeline_test.cpp": {
+      "sha256": "c045650e596f18a58d24c61b523675d3a7321e6a7a44a73e15881720dedf98e1",
+      "source": "azoth/tests/rhi/unit/pipeline/pipeline_test.cpp"
+    },
+    "tests/unit/profiler/profile_zone_test.cpp": {
+      "sha256": "e46403ad8e409ef5f2da0bbe0e7d235259d0854575447f33cb52193792849394",
+      "source": "azoth/tests/rhi/unit/profiler/profile_zone_test.cpp"
+    },
+    "tests/unit/profiler/profiler_test.cpp": {
+      "sha256": "eedbf59c05a1e082f808a9f94b61f317775e44fa4647bb7f7e7ddd669d0df5a5",
+      "source": "azoth/tests/rhi/unit/profiler/profiler_test.cpp"
+    },
+    "tests/unit/profiler/sink_entries_test.cpp": {
+      "sha256": "2bbc06997766e0e2eb009d7eccae5eb2d58511b5e35f0ad82967a5e715a331ee",
+      "source": "azoth/tests/rhi/unit/profiler/sink_entries_test.cpp"
+    },
+    "tests/unit/resources/buffer_test.cpp": {
+      "sha256": "ae389300ce740e47c4f3d48b1a1ec7f26e6dc9e009e9b3fd5c8442cb9b091947",
+      "source": "azoth/tests/rhi/unit/resources/buffer_test.cpp"
+    },
+    "tests/unit/resources/heap_test.cpp": {
+      "sha256": "d9f72bc04b3045d571856143547be40e0984bf178875a45bcb1ad426fe36402d",
+      "source": "azoth/tests/rhi/unit/resources/heap_test.cpp"
+    },
+    "tests/unit/resources/memory_release_test.cpp": {
+      "sha256": "69d11920cf3c7efd9dd95d469bf49ede8e5bfb5ae3c4b9859aede3da941ba466",
+      "source": "azoth/tests/rhi/unit/resources/memory_release_test.cpp"
+    },
+    "tests/unit/resources/sparse_test.cpp": {
+      "sha256": "0d374ea3cf2265600452709d5c28d4805b74bbfe0f56b4fb0dfac847bec3d42b",
+      "source": "azoth/tests/rhi/unit/resources/sparse_test.cpp"
+    },
+    "tests/unit/resources/texture_test.cpp": {
+      "sha256": "2fdc627d494dfb2580a86222c1f8788f417819292dfb2ae8eb5f7cb67efe8de5",
+      "source": "azoth/tests/rhi/unit/resources/texture_test.cpp"
+    },
+    "tests/unit/swapchain/swapchain_test.cpp": {
+      "sha256": "5514e0d4850c8d6410f00986cb690b12d4232f7dfef9b78045b8bb683a71a5fb",
+      "source": "azoth/tests/rhi/unit/swapchain/swapchain_test.cpp"
+    },
+    "tests/unit/sync/barrier_test.cpp": {
+      "sha256": "35406f1665b230ac50dd6a521bd0de059f72b88f234814dbac9d36d4158a1a24",
+      "source": "azoth/tests/rhi/unit/sync/barrier_test.cpp"
+    },
+    "tests/unit/sync/timeline_test.cpp": {
+      "sha256": "c0c229b3b91460d3d708d67730645f936b357602a0f8f7189fcc4cee185277c2",
+      "source": "azoth/tests/rhi/unit/sync/timeline_test.cpp"
+    },
+    "tests/unit/unique/raii_test.cpp": {
+      "sha256": "74116a95587f72ec12698fd7c0594fb34178cecc06aebb6d95549a0d928a07db",
+      "source": "azoth/tests/rhi/unit/unique/raii_test.cpp"
+    },
+    "tests/unit/unique/unique_test.cpp": {
+      "sha256": "e266a45f43973a597436ed198a48615017c97ed4d59912dc48d6b59207ae10c3",
+      "source": "azoth/tests/rhi/unit/unique/unique_test.cpp"
+    },
+    "tests/unit/validation/decorator_test.cpp": {
+      "sha256": "fe471982ece072c1f8a5c042b076b711aa98c544dc8ccccff5a6b375eaea941e",
+      "source": "azoth/tests/rhi/unit/validation/decorator_test.cpp"
+    },
+    "tests/unit/validation/native_access_test.cpp": {
+      "sha256": "54e73038f44581712782febb796a166d4f50150e4584ffe9903e6cf47b4e1e76",
+      "source": "azoth/tests/rhi/unit/validation/native_access_test.cpp"
+    },
+    "tests/unit/validation/registry_test.cpp": {
+      "sha256": "ded820c058879799717d9f3ed4476cf95f37b6dfc029b48ae246ab5d2025d4be",
+      "source": "azoth/tests/rhi/unit/validation/registry_test.cpp"
+    },
+    "tests/utils/resampler_test.cpp": {
+      "sha256": "39ba792ecf6bb848dd032a55bb4d4889a2385254f9f84e6748b0da0386b716d2",
+      "source": "azoth/tests/rhi/utils/resampler_test.cpp"
+    }
+  },
+  "build": {
+    "HEADERS": [
+      "azoth/rhi/backend/__detail/resource_tables.hpp",
+      "azoth/rhi/backend/__detail/table_validation.hpp",
+      "azoth/rhi/backend/allocation_tracker.hpp",
+      "azoth/rhi/backend/blocks/command_list.hpp",
+      "azoth/rhi/backend/blocks/command_pool.hpp",
+      "azoth/rhi/backend/blocks/common.hpp",
+      "azoth/rhi/backend/blocks/descriptor_arena.hpp",
+      "azoth/rhi/backend/blocks/device.hpp",
+      "azoth/rhi/backend/blocks/instance.hpp",
+      "azoth/rhi/backend/blocks/native_object.hpp",
+      "azoth/rhi/backend/blocks/queue.hpp",
+      "azoth/rhi/backend/blocks/swapchain.hpp",
+      "azoth/rhi/backend/device_tag.hpp",
+      "azoth/rhi/backend/dispatch.hpp",
+      "azoth/rhi/backend/interface.hpp",
+      "azoth/rhi/backend/support/__detail/blend_state.hpp",
+      "azoth/rhi/backend/support/__detail/resource_record.hpp",
+      "azoth/rhi/backend/support/__detail/subresource.hpp",
+      "azoth/rhi/backend/support/bounded_count.hpp",
+      "azoth/rhi/backend/support/containers.hpp",
+      "azoth/rhi/backend/support/format_info.hpp",
+      "azoth/rhi/backend/support/object_pool.hpp",
+      "azoth/rhi/backend/support/slot_map.hpp",
+      "azoth/rhi/builders/descriptor_builders.hpp",
+      "azoth/rhi/builders/device_builder.hpp",
+      "azoth/rhi/builders/pipeline_builders.hpp",
+      "azoth/rhi/builders/query_builders.hpp",
+      "azoth/rhi/builders/render_builders.hpp",
+      "azoth/rhi/builders/resource_builders.hpp",
+      "azoth/rhi/builders/swapchain_builders.hpp",
+      "azoth/rhi/builders/sync_builders.hpp",
+      "azoth/rhi/builders/texture_view_builders.hpp",
+      "azoth/rhi/commands/command.hpp",
+      "azoth/rhi/commands/copy_types.hpp",
+      "azoth/rhi/commands/frame_ring.hpp",
+      "azoth/rhi/commands/render.hpp",
+      "azoth/rhi/commands/sync.hpp",
+      "azoth/rhi/core/api.hpp",
+      "azoth/rhi/core/build_config.hpp",
+      "azoth/rhi/core/c_string.hpp",
+      "azoth/rhi/core/constants.hpp",
+      "azoth/rhi/core/debug_break.hpp",
+      "azoth/rhi/core/enums.hpp",
+      "azoth/rhi/core/external.hpp",
+      "azoth/rhi/core/flags.hpp",
+      "azoth/rhi/core/handle.hpp",
+      "azoth/rhi/core/hash.hpp",
+      "azoth/rhi/core/profiling.hpp",
+      "azoth/rhi/core/resource_handles.hpp",
+      "azoth/rhi/core/result.hpp",
+      "azoth/rhi/core/version.hpp",
+      "azoth/rhi/device/api_tags.hpp",
+      "azoth/rhi/device/device.hpp",
+      "azoth/rhi/device/selection.hpp",
+      "azoth/rhi/device/threading.hpp",
+      "azoth/rhi/host/allocator.hpp",
+      "azoth/rhi/host/presentation_backend.hpp",
+      "azoth/rhi/host/profiler.hpp",
+      "azoth/rhi/host/surface_source.hpp",
+      "azoth/rhi/host/tracy_profiler.hpp",
+      "azoth/rhi/imgui/renderer.hpp",
+      "azoth/rhi/module/abi_stamp.hpp",
+      "azoth/rhi/module/backend_module.hpp",
+      "azoth/rhi/module/entry_point.hpp",
+      "azoth/rhi/native/d3d12_config.hpp",
+      "azoth/rhi/native/d3d12_native.hpp",
+      "azoth/rhi/native/device_config.hpp",
+      "azoth/rhi/native/metal_config.hpp",
+      "azoth/rhi/native/metal_native.hpp",
+      "azoth/rhi/native/native_access.hpp",
+      "azoth/rhi/native/null_native.hpp",
+      "azoth/rhi/native/surface_payloads.hpp",
+      "azoth/rhi/native/vulkan_config.hpp",
+      "azoth/rhi/native/vulkan_native.hpp",
+      "azoth/rhi/ownership/raii.hpp",
+      "azoth/rhi/ownership/unique.hpp",
+      "azoth/rhi/present/swapchain.hpp",
+      "azoth/rhi/resources/binding_abi.hpp",
+      "azoth/rhi/resources/descriptors.hpp",
+      "azoth/rhi/resources/native_slot.hpp",
+      "azoth/rhi/resources/pipeline.hpp",
+      "azoth/rhi/resources/query.hpp",
+      "azoth/rhi/resources/resources.hpp",
+      "azoth/rhi/resources/texture_view.hpp",
+      "azoth/rhi/rhi.hpp",
+      "azoth/rhi/utils/resampler.hpp",
+      "azoth/rhi/validation/registry.hpp"
+    ],
+    "SOURCES": [
+      "rhi/__backends/d3d12/adoption.cpp",
+      "rhi/__backends/d3d12/backend.cpp",
+      "rhi/__backends/d3d12/barriers.cpp",
+      "rhi/__backends/d3d12/blit.cpp",
+      "rhi/__backends/d3d12/buffer.cpp",
+      "rhi/__backends/d3d12/common.cpp",
+      "rhi/__backends/d3d12/copy.cpp",
+      "rhi/__backends/d3d12/descriptors.cpp",
+      "rhi/__backends/d3d12/device.cpp",
+      "rhi/__backends/d3d12/external.cpp",
+      "rhi/__backends/d3d12/layout.cpp",
+      "rhi/__backends/d3d12/memory.cpp",
+      "rhi/__backends/d3d12/pipeline.cpp",
+      "rhi/__backends/d3d12/query.cpp",
+      "rhi/__backends/d3d12/queue.cpp",
+      "rhi/__backends/d3d12/render.cpp",
+      "rhi/__backends/d3d12/sampler_heap.cpp",
+      "rhi/__backends/d3d12/swapchain.cpp",
+      "rhi/__backends/d3d12/sync.cpp",
+      "rhi/__backends/d3d12/tables.cpp",
+      "rhi/__backends/d3d12/texture.cpp",
+      "rhi/__backends/metal/adoption.cpp",
+      "rhi/__backends/metal/backend.cpp",
+      "rhi/__backends/metal/buffer_texture.cpp",
+      "rhi/__backends/metal/commands.cpp",
+      "rhi/__backends/metal/common.cpp",
+      "rhi/__backends/metal/descriptors.cpp",
+      "rhi/__backends/metal/device.cpp",
+      "rhi/__backends/metal/external.cpp",
+      "rhi/__backends/metal/formats.cpp",
+      "rhi/__backends/metal/heap.cpp",
+      "rhi/__backends/metal/instance.cpp",
+      "rhi/__backends/metal/pipeline.cpp",
+      "rhi/__backends/metal/query.cpp",
+      "rhi/__backends/metal/queue.cpp",
+      "rhi/__backends/metal/render.cpp",
+      "rhi/__backends/metal/swapchain.cpp",
+      "rhi/__backends/metal/sync.cpp",
+      "rhi/__backends/metal/tables.cpp",
+      "rhi/__backends/metal4/adoption.cpp",
+      "rhi/__backends/metal4/backend.cpp",
+      "rhi/__backends/metal4/buffer_texture.cpp",
+      "rhi/__backends/metal4/commands.cpp",
+      "rhi/__backends/metal4/common.cpp",
+      "rhi/__backends/metal4/descriptors.cpp",
+      "rhi/__backends/metal4/device.cpp",
+      "rhi/__backends/metal4/external.cpp",
+      "rhi/__backends/metal4/formats.cpp",
+      "rhi/__backends/metal4/heap.cpp",
+      "rhi/__backends/metal4/instance.cpp",
+      "rhi/__backends/metal4/pipeline.cpp",
+      "rhi/__backends/metal4/query.cpp",
+      "rhi/__backends/metal4/queue.cpp",
+      "rhi/__backends/metal4/render.cpp",
+      "rhi/__backends/metal4/swapchain.cpp",
+      "rhi/__backends/metal4/sync.cpp",
+      "rhi/__backends/metal4/tables.cpp",
+      "rhi/__backends/metal_common/conversions.cpp",
+      "rhi/__backends/metal_common/metal_cpp_impl.cpp",
+      "rhi/__backends/null/backend.cpp",
+      "rhi/__backends/vulkan/adoption.cpp",
+      "rhi/__backends/vulkan/backend.cpp",
+      "rhi/__backends/vulkan/commands.cpp",
+      "rhi/__backends/vulkan/conversions.cpp",
+      "rhi/__backends/vulkan/descriptors.cpp",
+      "rhi/__backends/vulkan/destroy.cpp",
+      "rhi/__backends/vulkan/external.cpp",
+      "rhi/__backends/vulkan/instance.cpp",
+      "rhi/__backends/vulkan/queue.cpp",
+      "rhi/__backends/vulkan/swapchain.cpp",
+      "rhi/__backends/vulkan/swapchain_bundle.cpp",
+      "rhi/__backends/vulkan/tables.cpp",
+      "rhi/__backends/vulkan/vma_impl.cpp",
+      "rhi/__detail/clip_space.cpp",
+      "rhi/backend/__detail/table_validation.cpp",
+      "rhi/backend/device_tag.cpp",
+      "rhi/builders/descriptor_builders.cpp",
+      "rhi/builders/device_builder.cpp",
+      "rhi/builders/pipeline_builders.cpp",
+      "rhi/builders/query_builders.cpp",
+      "rhi/builders/render_builders.cpp",
+      "rhi/builders/resource_builders.cpp",
+      "rhi/builders/swapchain_builders.cpp",
+      "rhi/builders/sync_builders.cpp",
+      "rhi/builders/texture_view_builders.cpp",
+      "rhi/commands/frame_ring.cpp",
+      "rhi/device/allocation_tracker.cpp",
+      "rhi/device/facades.cpp",
+      "rhi/device/selection.cpp",
+      "rhi/host/allocator.cpp",
+      "rhi/host/presentation_backend.cpp",
+      "rhi/host/presentation_vulkan.cpp",
+      "rhi/host/process_state.cpp",
+      "rhi/host/profiler.cpp",
+      "rhi/host/tracy_metal.mm",
+      "rhi/host/tracy_metal4.mm",
+      "rhi/host/tracy_profiler.cpp",
+      "rhi/imgui/renderer.cpp",
+      "rhi/module/backend_module.cpp",
+      "rhi/native/null_native.cpp",
+      "rhi/ownership/raii.cpp",
+      "rhi/resources/binding_abi.cpp",
+      "rhi/utils/resampler.cpp",
+      "rhi/validation/decorator.cpp",
+      "rhi/validation/registry.cpp"
+    ],
+    "PRIVATE_HEADERS": [
+      "rhi/__backends/d3d12/barrier_tables.hpp",
+      "rhi/__backends/d3d12/internal.hpp",
+      "rhi/__backends/metal/internal.hpp",
+      "rhi/__backends/metal4/internal.hpp",
+      "rhi/__backends/metal_common/conversions.hpp",
+      "rhi/__backends/metal_common/retire.hpp",
+      "rhi/__backends/null/internal.hpp",
+      "rhi/__backends/registration.hpp",
+      "rhi/__backends/vulkan/barrier_tables.hpp",
+      "rhi/__backends/vulkan/enumeration.hpp",
+      "rhi/__backends/vulkan/internal.hpp",
+      "rhi/__backends/vulkan/layouts.hpp",
+      "rhi/__backends/vulkan/swapchain_bundle.hpp",
+      "rhi/__detail/driver_version.hpp",
+      "rhi/device/granted_features.hpp",
+      "rhi/host/tracy_metal.hpp",
+      "rhi/validation/decorator.hpp"
+    ],
+    "TESTS": [],
+    "HEADER_NAMES": [
+      "backend/__detail/resource_tables.hpp",
+      "backend/__detail/table_validation.hpp",
+      "backend/allocation_tracker.hpp",
+      "backend/blocks/command_list.hpp",
+      "backend/blocks/command_pool.hpp",
+      "backend/blocks/common.hpp",
+      "backend/blocks/descriptor_arena.hpp",
+      "backend/blocks/device.hpp",
+      "backend/blocks/instance.hpp",
+      "backend/blocks/native_object.hpp",
+      "backend/blocks/queue.hpp",
+      "backend/blocks/swapchain.hpp",
+      "backend/device_tag.hpp",
+      "backend/dispatch.hpp",
+      "backend/interface.hpp",
+      "backend/support/__detail/blend_state.hpp",
+      "backend/support/__detail/resource_record.hpp",
+      "backend/support/__detail/subresource.hpp",
+      "backend/support/bounded_count.hpp",
+      "backend/support/containers.hpp",
+      "backend/support/format_info.hpp",
+      "backend/support/object_pool.hpp",
+      "backend/support/slot_map.hpp",
+      "builders/descriptor_builders.hpp",
+      "builders/device_builder.hpp",
+      "builders/pipeline_builders.hpp",
+      "builders/query_builders.hpp",
+      "builders/render_builders.hpp",
+      "builders/resource_builders.hpp",
+      "builders/swapchain_builders.hpp",
+      "builders/sync_builders.hpp",
+      "builders/texture_view_builders.hpp",
+      "commands/command.hpp",
+      "commands/copy_types.hpp",
+      "commands/frame_ring.hpp",
+      "commands/render.hpp",
+      "commands/sync.hpp",
+      "core/api.hpp",
+      "core/build_config.hpp",
+      "core/c_string.hpp",
+      "core/constants.hpp",
+      "core/debug_break.hpp",
+      "core/enums.hpp",
+      "core/external.hpp",
+      "core/flags.hpp",
+      "core/handle.hpp",
+      "core/hash.hpp",
+      "core/profiling.hpp",
+      "core/resource_handles.hpp",
+      "core/result.hpp",
+      "core/version.hpp",
+      "device/api_tags.hpp",
+      "device/device.hpp",
+      "device/selection.hpp",
+      "device/threading.hpp",
+      "host/allocator.hpp",
+      "host/presentation_backend.hpp",
+      "host/profiler.hpp",
+      "host/surface_source.hpp",
+      "host/tracy_profiler.hpp",
+      "module/abi_stamp.hpp",
+      "module/backend_module.hpp",
+      "module/entry_point.hpp",
+      "native/d3d12_config.hpp",
+      "native/d3d12_native.hpp",
+      "native/device_config.hpp",
+      "native/metal_config.hpp",
+      "native/metal_native.hpp",
+      "native/native_access.hpp",
+      "native/null_native.hpp",
+      "native/surface_payloads.hpp",
+      "native/vulkan_config.hpp",
+      "native/vulkan_native.hpp",
+      "ownership/raii.hpp",
+      "ownership/unique.hpp",
+      "present/swapchain.hpp",
+      "resources/binding_abi.hpp",
+      "resources/descriptors.hpp",
+      "resources/native_slot.hpp",
+      "resources/pipeline.hpp",
+      "resources/query.hpp",
+      "resources/resources.hpp",
+      "resources/texture_view.hpp",
+      "rhi.hpp",
+      "validation/registry.hpp"
+    ],
+    "IMGUI_HEADER_NAMES": [
+      "imgui/renderer.hpp"
+    ],
+    "UTILS_HEADER_NAMES": [
+      "utils/resampler.hpp"
+    ],
+    "COMMON_SOURCES": [
+      "__backends/registration.hpp",
+      "__detail/clip_space.cpp",
+      "__detail/driver_version.hpp",
+      "backend/__detail/table_validation.cpp",
+      "backend/device_tag.cpp",
+      "builders/descriptor_builders.cpp",
+      "builders/device_builder.cpp",
+      "builders/pipeline_builders.cpp",
+      "builders/query_builders.cpp",
+      "builders/render_builders.cpp",
+      "builders/resource_builders.cpp",
+      "builders/swapchain_builders.cpp",
+      "builders/sync_builders.cpp",
+      "builders/texture_view_builders.cpp",
+      "commands/frame_ring.cpp",
+      "device/allocation_tracker.cpp",
+      "device/facades.cpp",
+      "device/granted_features.hpp",
+      "device/selection.cpp",
+      "host/allocator.cpp",
+      "host/presentation_backend.cpp",
+      "host/process_state.cpp",
+      "host/profiler.cpp",
+      "host/tracy_metal.hpp",
+      "module/backend_module.cpp",
+      "native/null_native.cpp",
+      "ownership/raii.cpp",
+      "resources/binding_abi.cpp",
+      "validation/decorator.cpp",
+      "validation/decorator.hpp",
+      "validation/registry.cpp"
+    ],
+    "VULKAN_SOURCES": [
+      "__backends/vulkan/adoption.cpp",
+      "__backends/vulkan/backend.cpp",
+      "__backends/vulkan/barrier_tables.hpp",
+      "__backends/vulkan/commands.cpp",
+      "__backends/vulkan/conversions.cpp",
+      "__backends/vulkan/descriptors.cpp",
+      "__backends/vulkan/destroy.cpp",
+      "__backends/vulkan/enumeration.hpp",
+      "__backends/vulkan/external.cpp",
+      "__backends/vulkan/instance.cpp",
+      "__backends/vulkan/internal.hpp",
+      "__backends/vulkan/layouts.hpp",
+      "__backends/vulkan/queue.cpp",
+      "__backends/vulkan/swapchain.cpp",
+      "__backends/vulkan/swapchain_bundle.cpp",
+      "__backends/vulkan/swapchain_bundle.hpp",
+      "__backends/vulkan/tables.cpp",
+      "__backends/vulkan/vma_impl.cpp",
+      "host/presentation_vulkan.cpp"
+    ],
+    "D3D12_SOURCES": [
+      "__backends/d3d12/adoption.cpp",
+      "__backends/d3d12/backend.cpp",
+      "__backends/d3d12/barrier_tables.hpp",
+      "__backends/d3d12/barriers.cpp",
+      "__backends/d3d12/blit.cpp",
+      "__backends/d3d12/buffer.cpp",
+      "__backends/d3d12/common.cpp",
+      "__backends/d3d12/copy.cpp",
+      "__backends/d3d12/descriptors.cpp",
+      "__backends/d3d12/device.cpp",
+      "__backends/d3d12/external.cpp",
+      "__backends/d3d12/internal.hpp",
+      "__backends/d3d12/layout.cpp",
+      "__backends/d3d12/memory.cpp",
+      "__backends/d3d12/pipeline.cpp",
+      "__backends/d3d12/query.cpp",
+      "__backends/d3d12/queue.cpp",
+      "__backends/d3d12/render.cpp",
+      "__backends/d3d12/sampler_heap.cpp",
+      "__backends/d3d12/swapchain.cpp",
+      "__backends/d3d12/sync.cpp",
+      "__backends/d3d12/tables.cpp",
+      "__backends/d3d12/texture.cpp"
+    ],
+    "METAL_COMMON_SOURCES": [
+      "__backends/metal_common/conversions.cpp",
+      "__backends/metal_common/conversions.hpp",
+      "__backends/metal_common/metal_cpp_impl.cpp",
+      "__backends/metal_common/retire.hpp"
+    ],
+    "METAL_SOURCES": [
+      "__backends/metal/adoption.cpp",
+      "__backends/metal/backend.cpp",
+      "__backends/metal/buffer_texture.cpp",
+      "__backends/metal/commands.cpp",
+      "__backends/metal/common.cpp",
+      "__backends/metal/descriptors.cpp",
+      "__backends/metal/device.cpp",
+      "__backends/metal/external.cpp",
+      "__backends/metal/formats.cpp",
+      "__backends/metal/heap.cpp",
+      "__backends/metal/instance.cpp",
+      "__backends/metal/internal.hpp",
+      "__backends/metal/pipeline.cpp",
+      "__backends/metal/query.cpp",
+      "__backends/metal/queue.cpp",
+      "__backends/metal/render.cpp",
+      "__backends/metal/swapchain.cpp",
+      "__backends/metal/sync.cpp",
+      "__backends/metal/tables.cpp"
+    ],
+    "METAL4_SOURCES": [
+      "__backends/metal4/adoption.cpp",
+      "__backends/metal4/backend.cpp",
+      "__backends/metal4/buffer_texture.cpp",
+      "__backends/metal4/commands.cpp",
+      "__backends/metal4/common.cpp",
+      "__backends/metal4/descriptors.cpp",
+      "__backends/metal4/device.cpp",
+      "__backends/metal4/external.cpp",
+      "__backends/metal4/formats.cpp",
+      "__backends/metal4/heap.cpp",
+      "__backends/metal4/instance.cpp",
+      "__backends/metal4/internal.hpp",
+      "__backends/metal4/pipeline.cpp",
+      "__backends/metal4/query.cpp",
+      "__backends/metal4/queue.cpp",
+      "__backends/metal4/render.cpp",
+      "__backends/metal4/swapchain.cpp",
+      "__backends/metal4/sync.cpp",
+      "__backends/metal4/tables.cpp"
+    ],
+    "NULL_SOURCES": [
+      "__backends/null/backend.cpp",
+      "__backends/null/internal.hpp"
+    ],
+    "TRACY_SOURCES": [
+      "host/tracy_profiler.cpp"
+    ],
+    "TRACY_METAL_SOURCES": [
+      "host/tracy_metal.mm"
+    ],
+    "TRACY_METAL4_SOURCES": [
+      "host/tracy_metal4.mm"
+    ],
+    "IMGUI_SOURCES": [
+      "imgui/renderer.cpp"
+    ],
+    "UTILS_SOURCES": [
+      "utils/resampler.cpp"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+---
+InheritParentConfig: true
+# This package has no delegate header.
+Checks: '-azoth-engine-delegates'
